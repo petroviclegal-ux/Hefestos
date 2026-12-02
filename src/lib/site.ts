@@ -127,6 +127,17 @@ export const PERSON_PROFILES: Record<
     ],
     role: { sr: 'advokat i partner', en: 'lawyer and partner' },
   },
+  // TODO(client): add LinkedIn or other profiles once each person confirms them.
+  'alexey-kichaykin': {
+    path: 'management/alexey-kichaykin',
+    sameAs: [],
+    role: { sr: 'izvršni direktor', en: 'chief executive officer' },
+  },
+  'samir-shalabi': {
+    path: 'management/samir-shalabi',
+    sameAs: [],
+    role: { sr: 'predstavnik za Bliski istok', en: 'Middle East representative' },
+  },
 };
 
 /** Who signs an article unless it says otherwise (see Article.byline). */

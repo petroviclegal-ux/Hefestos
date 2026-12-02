@@ -1,5 +1,8 @@
-import { type Locale } from './site';
+import { DEFAULT_AUTHOR, type Locale } from './site';
 import { saleEn, saleSr } from './insights-sale';
+import { teamEn, teamSr } from './insights-team';
+import { gulfEn, gulfSr } from './insights-gulf';
+import { sanctionsEn, sanctionsSr } from './insights-sanctions';
 
 /**
  * Bilingual "Insights" articles — the site's SEO content engine. Each article
@@ -95,6 +98,12 @@ export type Article = {
    * Interviews (`about`) never carry a byline.
    */
   byline?: false;
+  /**
+   * Slug of the person who signs the article, when it is not DEFAULT_AUTHOR.
+   * Must have an entry in PERSON_PROFILES (site.ts) so the byline has a
+   * profile page to point to.
+   */
+  author?: string;
   /**
    * For an interview: the person the article is about. `slug` must match that
    * person's slug in content.ts, which is what ties the cover photograph here
@@ -2794,9 +2803,15 @@ const sr: Article[] = [
 ];
 
 const byLocale: Record<Locale, Article[]> = {
-  en: [...en, ...saleEn],
-  sr: [...sr, ...saleSr],
+  en: [...en, ...saleEn, ...teamEn, ...gulfEn, ...sanctionsEn],
+  sr: [...sr, ...saleSr, ...teamSr, ...gulfSr, ...sanctionsSr],
 };
+
+/** Slug of the person who signs an article, or undefined for unsigned ones. */
+export function articleAuthor(a: Article): string | undefined {
+  if (a.about || a.byline === false) return undefined;
+  return a.author ?? DEFAULT_AUTHOR;
+}
 
 export function getArticles(locale: Locale): Article[] {
   return [...byLocale[locale]].sort((a, b) => b.date.localeCompare(a.date));

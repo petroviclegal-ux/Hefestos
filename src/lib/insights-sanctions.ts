@@ -1,0 +1,357 @@
+import type { Article } from './insights';
+
+/**
+ * Alexey Kichaykin's articles on sanctions and M&A in Serbia.
+ *
+ * ACCURACY: checked on 2.12.2026. Primary sources: US Treasury release
+ * jy2777 (10.1.2025) and sb0290 (22.10.2025), OFAC FAQ on the 50 percent
+ * rule, Council of the EU best practices (doc. 11623/24), UK Russia (Sanctions)
+ * Regulations 2019 reg. 7, European Commission Serbia 2026 Report (4.11.2026),
+ * MOL and Government of Serbia releases on NIS (19.1.2026, 17.6.2026), NBS
+ * decision on Sberbank Srbija (28.2.2022), Decree 81 (1.3.2022). Licence
+ * dates after October 2025, NIS shareholdings, the refinery stoppage and the
+ * Lukoil sale come from media reports (Interfax, N1, Reuters, The National)
+ * and are presented as reported. Time-sensitive: re-check before any update.
+ */
+
+export const sanctionsEn: Article[] = [
+  {
+    slug: 'sanctions-and-ma-in-serbia',
+    date: '2026-11-28',
+    author: 'alexey-kichaykin',
+    title: 'Sanctions and M&A in Serbia: Lessons from NIS',
+    description:
+      'Serbia has not adopted EU sanctions on Russia, yet US, EU and UK rules decide Serbian deals. The NIS case, the ownership tests and what to check before signing.',
+    keywords: [
+      'sanctions M&A Serbia',
+      'NIS sanctions',
+      'OFAC 50 percent rule',
+      'sanctions due diligence',
+      'Russian ownership Serbia',
+      'NIS MOL',
+    ],
+    cover: {
+      src: '/images/team/alexey-kichaykin-hefestos-capital.jpg',
+      alt: 'Alexey Kichaykin, Chief Executive Officer of Hefestos Capital',
+      caption: 'Alexey Kichaykin, Chief Executive Officer of Hefestos Capital.',
+      person: 'alexey-kichaykin',
+    },
+    body: [
+      { kind: 'p', text: 'Serbia has not aligned with the EU’s restrictive measures against Russia. The European Commission’s Serbia 2026 Report, published on 4 November 2026, puts the country’s alignment with EU foreign policy decisions at 63% as of 1 September 2026, down from 67% a year earlier. A Serbian court will not void a contract because one party is on an EU or US list. That does not make sanctions irrelevant to Serbian deals. Buyers from the EU, lenders, and the banks that move euros and dollars all apply their own regimes, and a Serbian company with the wrong shareholder can find that no one is able to buy it, finance it or pay it.' },
+      { kind: 'h2', text: 'What happened to NIS' },
+      { kind: 'p', text: 'Naftna industrija Srbije is the clearest example in the region. On 10 January 2025 the US Treasury designated Gazprom Neft and named NIS in the annex of affected subsidiaries. What followed was almost two years of licences, deadlines and a sale that, at the time of writing, has still not closed.' },
+      {
+        kind: 'table',
+        caption: 'NIS under US sanctions: the main dates',
+        head: ['Date', 'Event'],
+        rows: [
+          ['10 Jan 2025', 'OFAC designates Gazprom Neft; NIS is named among its subsidiaries'],
+          ['Jan to Oct 2025', 'A series of OFAC licences lets NIS keep operating; the fifth runs to 27 August, followed by postponements to 1 and then 8 October'],
+          ['9 Oct 2025', 'Sanctions take full effect, as reported by the media'],
+          ['Dec 2025', 'The Pančevo refinery stops after crude deliveries through the JANAF pipeline end'],
+          ['31 Dec 2025', 'OFAC licenses operations to 23 January 2026; production resumes after 36 days'],
+          ['19 Jan 2026', 'MOL signs a binding heads of agreement for the Russian owners’ 56.15%; Serbia is to gain a further 5%'],
+          ['16 Jun 2026', 'MOL and the Serbian government sign a shareholders’ agreement, effective only if OFAC approves the sale'],
+          ['5 Nov 2026', 'OFAC licenses MOL’s preparatory steps until 28 February 2027; completion needs a separate authorisation'],
+        ],
+        note: 'Sources: US Treasury, NIS, MOL and Government of Serbia releases; Reuters, Interfax and Hydrocarbon Processing for licence dates after October 2025 and the refinery stoppage.',
+      },
+      { kind: 'p', text: 'The ownership explains why the sale depends on Washington’s approval. According to Interfax, Gazprom Neft holds 44.85% directly, JSC Intelligence, managed by Gazprom Capital, holds 11.3%, and the Republic of Serbia 29.87%. Because NIS was named in the US designation itself, no ownership arithmetic was needed to block it. MOL has said that its agreement with the Serbian government does not yet mark the end of the sale process, and no price has been disclosed.' },
+      {
+        kind: 'bars',
+        title: 'Who owns NIS',
+        unit: '%',
+        items: [
+          { label: 'Gazprom Neft', value: 44.85 },
+          { label: 'Republic of Serbia', value: 29.87 },
+          { label: 'JSC Intelligence (Gazprom Capital)', value: 11.3 },
+          { label: 'Other shareholders', value: 13.98 },
+        ],
+        note: 'As reported by Interfax on 5 November 2026. Gazprom also holds one share directly.',
+      },
+      { kind: 'p', text: 'The commercial lesson is in the timetable. Between the designation and a buyer’s signature on heads of agreement, twelve months passed; almost eleven more have passed since without completion. During that time the refinery stopped for 36 days, and the company operated on licences of a few weeks each. Any Serbian business with a shareholder that could be designated carries a version of this risk, whether or not anyone is negotiating to buy it.' },
+      { kind: 'h2', text: 'Three ownership tests' },
+      { kind: 'p', text: 'A company does not need to appear on a list to be blocked. Each regime extends the designation to companies its targets own or control, and the tests differ in ways that matter when a cap table is split.' },
+      {
+        kind: 'table',
+        caption: 'When a company is treated as belonging to a sanctioned person',
+        head: ['Regime', 'Ownership', 'Control'],
+        rows: [
+          ['United States (OFAC)', '50% or more, owned in aggregate by one or more blocked persons', 'Control alone does not trigger the 50% rule, though OFAC can designate on that basis'],
+          ['European Union', '50% or more of the proprietary rights, or a majority interest; holdings of several listed persons are added together', 'Power to appoint a majority of the board, or to exercise dominant influence in fact'],
+          ['United Kingdom', 'More than 50% of shares or voting rights, or the right to appoint a majority of the board', 'Where it is reasonable to expect the company’s affairs to be run as the designated person wishes'],
+        ],
+        note: 'Sources: OFAC FAQs on the 50 percent rule; Council of the EU, best practices for restrictive measures (doc. 11623/24, 3 July 2024, not legally binding); Russia (Sanctions) (EU Exit) Regulations 2019, reg. 7.',
+      },
+      { kind: 'p', text: 'Aggregation is where screening usually goes wrong. Two designated shareholders with 30% and 25% each do not trip a test individually, yet under both the US and EU approach the company is treated as owned by them. The UK and EU control limbs reach further still: a 20% shareholder with the right to appoint the board can be enough.' },
+      { kind: 'h2', text: 'Why a non-aligned country still applies them' },
+      { kind: 'p', text: 'Serbian banks settle euro and dollar payments through correspondent banks in the EU and the US, and they keep that access by applying those regimes to their own clients. Since Executive Order 14114 of December 2023, OFAC can also cut off foreign banks that conduct significant transactions involving Russia’s military-industrial base, which makes compliance departments cautious well beyond what the lists strictly require. On the buyer’s side, Article 8a of the EU’s Regulation 833/2014, added in June 2024, requires EU parent companies to use their best efforts to ensure that their non-EU subsidiaries do not undermine the sanctions. A Serbian subsidiary of a German or Austrian group buys under its parent’s rules.' },
+      { kind: 'h2', text: 'What to check before signing' },
+      { kind: 'ul', items: [
+        'The full ownership chain of the target and of the counterparty, up to the individuals, screened against the US, EU and UK lists, with holdings of related persons added together.',
+        'Board appointment rights, shareholder agreements and nominee arrangements, since the EU and UK control tests look at them.',
+        'Where the target’s revenue and supplies depend on a sanctioned counterparty, as NIS depended on crude delivered through JANAF.',
+        'How the price will be paid: which currency, through which banks, and whether those banks have confirmed they will process the payment.',
+        'Representations on sanctions status at signing and at closing, and the right to terminate if a party is designated in between.',
+      ] },
+      { kind: 'p', text: 'How these checks change when the seller itself is Russian-owned, including the approvals that may be needed in Russia, is the subject of the article on [buying from a Russian-owned seller](insights/buying-from-a-russian-owned-seller-serbia).' },
+      { kind: 'h2', text: 'Where next' },
+      { kind: 'links', items: [
+        { label: 'Buying from a Russian-owned seller', to: 'insights/buying-from-a-russian-owned-seller-serbia' },
+        { label: 'Due diligence: what buyers look for', to: 'insights/due-diligence-what-buyers-look-for' },
+        { label: 'Gulf capital in Serbia', to: 'insights/gulf-investment-in-serbia' },
+        { label: 'M&A advisory in Serbia', to: 'ma-advisory-serbia' },
+      ] },
+      { kind: 'p', text: 'This article reflects publicly available information as of 2 December 2026 and is not legal advice. Sanctions rules and licences change frequently; each transaction needs its own screening with sanctions counsel in the relevant jurisdictions.' },
+    ],
+    faq: [
+      { question: 'Has Serbia adopted EU sanctions against Russia?', answer: 'No. The European Commission’s Serbia 2026 Report states that Serbia has not aligned with the EU’s restrictive measures against Russia and Belarus, and puts its overall alignment with EU foreign policy decisions at 63% as of 1 September 2026.' },
+      { question: 'What is the OFAC 50 percent rule?', answer: 'A company owned 50% or more, directly or indirectly and in aggregate, by one or more blocked persons is itself treated as blocked, even if it does not appear on the list.' },
+      { question: 'Has the sale of NIS to MOL been completed?', answer: 'Not as of 2 December 2026. MOL signed a binding heads of agreement on 19 January 2026, and on 5 November 2026 OFAC licensed preparatory steps until 28 February 2027. Completion requires a separate OFAC authorisation.' },
+    ],
+  },
+  {
+    slug: 'buying-from-a-russian-owned-seller-serbia',
+    date: '2026-12-02',
+    author: 'alexey-kichaykin',
+    title: 'Buying from a Russian-Owned Seller in Serbia',
+    description:
+      'What a buyer checks when the seller of a Serbian company is Russian-owned: designation, EU and bank rules, OFAC licences, approval in Russia and the contract.',
+    keywords: [
+      'buying Russian-owned company Serbia',
+      'Russian investors exit Serbia',
+      'OFAC licence acquisition',
+      'Decree 81 Russia approval',
+      'sanctions clauses share purchase agreement',
+      'Sberbank Srbija AIK Banka',
+    ],
+    cover: {
+      src: '/images/team/alexey-kichaykin-sankcije.jpg',
+      alt: 'Alexey Kichaykin, Chief Executive Officer of Hefestos Capital',
+      caption: 'Alexey Kichaykin, Chief Executive Officer of Hefestos Capital.',
+      person: 'alexey-kichaykin',
+    },
+    body: [
+      { kind: 'p', text: 'Since 2022 several Russian-owned businesses in the region have changed hands or tried to. On 28 February 2022 the National Bank of Serbia put Sberbank Srbija into resolution and transferred it to AIK Banka the next day. Sberbank’s banks in Sarajevo and Banja Luka were sold within weeks. NIS has had a buyer since January 2026 and is still waiting for US approval. In November 2026 a consortium led by Eldridge agreed to buy Lukoil’s international assets, also subject to OFAC. A Russian-owned seller is not necessarily a sanctioned one, but the buyer works through a different set of checks, and the timetable depends on authorities neither party controls.' },
+      {
+        kind: 'timeline',
+        title: 'From sanctions to a sale: three regional cases',
+        unit: 'months',
+        items: [
+          { label: 'Sberbank Srbija: resolution and sale to AIK Banka', start: 0, end: 0.1 },
+          { label: 'NIS: designation to heads of agreement with MOL', start: 0, end: 12 },
+          { label: 'NIS: since heads of agreement, not yet closed', start: 12, end: 23 },
+          { label: 'Lukoil international assets: designation to agreed sale', start: 0, end: 13 },
+        ],
+        note: 'Months from the sanctions event (NIS: 10 January 2025; Lukoil: 22 October 2025) to 2 December 2026. The Sberbank Srbija transfer took one day. NIS and Lukoil both await OFAC authorisation.',
+      },
+      { kind: 'h2', text: 'First question: is the seller blocked?' },
+      { kind: 'p', text: 'The answer comes from the ownership chain, screened against the US, EU and UK lists, with holdings of designated persons added together and control rights examined. The three tests are compared in the article on [sanctions and M&A in Serbia](insights/sanctions-and-ma-in-serbia). If the result is clearly negative, the deal proceeds as an ordinary acquisition with additional checks. If it is positive, or unclear, nothing should be signed before sanctions counsel has given a view.' },
+      { kind: 'h2', text: 'A seller that is not designated' },
+      { kind: 'p', text: 'Three things still need attention. An EU buyer, or a Serbian subsidiary of an EU group, is bound by Regulation 833/2014: Article 5aa bars transactions with a non-EU entity more than 50% owned by the Russian state-linked companies listed in its Annex XIX, which includes Gazprom Neft, and Article 8a requires EU parents to make sure their non-EU subsidiaries do not undermine the sanctions. Second, the payment: the bank receiving the price for a Russian shareholder will apply its own know-your-client checks, and since Executive Order 14114 foreign banks risk US measures for significant transactions involving Russia’s military-industrial base. A buyer should know before signing which bank will pay, which will receive, and that both have accepted the transaction. Third, the seller’s status can change between signing and closing, which the agreement has to address.' },
+      { kind: 'h2', text: 'A seller that is designated' },
+      { kind: 'p', text: 'Then the transaction needs a licence, and the NIS case shows how OFAC licenses in stages. A first licence allowed negotiations about the sale, extended several times, most recently to 11 December 2026. A second, issued to MOL on 5 November 2026, allows preparatory transactions until 28 February 2027 and expressly does not allow completion, which requires a further authorisation. For the sale of NIS’s subsidiaries in Bulgaria and Romania, OFAC was reported in November 2026 to have issued a licence on condition that the proceeds go into a blocked account in the US. A seller that hoped to receive the money should read that condition first.' },
+      { kind: 'h2', text: 'Approval in Russia' },
+      { kind: 'p', text: 'Decree No. 81 of 1 March 2022 requires Russian residents to obtain permission from the Government Commission for transactions with persons from “unfriendly” states that give rise to ownership of securities or real estate. The decree’s wording on securities is not limited to Russian issuers, and MOL’s November 2026 licence expressly covers obtaining Russian government permits for NIS. Public sources do not settle whether the decree applies to every sale of a Serbian company by a Russian owner to an EU buyer, and a share in a Serbian d.o.o. is not a security. Russian counsel should answer that question at the start, because the Commission’s timetable is outside the parties’ control.' },
+      { kind: 'p', text: 'The harsher exit conditions often cited, a discount of at least 60% and a contribution to the Russian budget of at least 35% of market value since October 2024, are described in published sources for sales of Russian companies by investors from unfriendly states. We found no source applying them to a Russian owner’s sale of a foreign subsidiary.' },
+      { kind: 'h2', text: 'What goes into the agreement' },
+      {
+        kind: 'table',
+        caption: 'Sanctions provisions in a purchase from a Russian-owned seller',
+        head: ['Provision', 'Purpose'],
+        rows: [
+          ['Seller’s representation on its full ownership chain and sanctions status', 'Gives the buyer a claim if the screening was based on false information'],
+          ['Repetition of that representation at closing', 'Covers a designation between signing and closing'],
+          ['Conditions: OFAC or other licences, Russian approval if required, merger control', 'Closing happens only when every authority has agreed'],
+          ['Long-stop date with room for licence extensions', 'NIS licences have run in periods of one to five months'],
+          ['Payment mechanics: currency, banks, escrow, blocked account if a licence requires it', 'Ensures the price can actually be paid and received'],
+          ['Termination right if a party is designated', 'Lets the other party leave without breaching'],
+        ],
+      },
+      { kind: 'h2', text: 'Where next' },
+      { kind: 'links', items: [
+        { label: 'Sanctions and M&A in Serbia: lessons from NIS', to: 'insights/sanctions-and-ma-in-serbia' },
+        { label: 'The share purchase agreement: warranties, escrow, price adjustments', to: 'insights/sale-agreement-warranties-escrow-price-adjustments' },
+        { label: 'Merger control in Serbia', to: 'insights/merger-control-filing-in-serbia' },
+        { label: 'How to buy a company: the acquisition process', to: 'insights/how-to-buy-a-company-acquisition-process' },
+      ] },
+      { kind: 'p', text: 'This article reflects publicly available information as of 2 December 2026 and is not legal advice. Each transaction with a Russian-owned party needs advice from sanctions counsel in the relevant jurisdictions and, where Russian approval may be needed, from Russian counsel.' },
+    ],
+    faq: [
+      { question: 'Can a Serbian company be bought from a Russian owner?', answer: 'Yes, if neither the seller nor its owners are designated, or if the necessary licences are obtained. The buyer screens the full ownership chain, confirms that payment can be made through the banks involved, and checks whether approval in Russia is required.' },
+      { question: 'What does an OFAC licence for an acquisition look like?', answer: 'In the NIS case OFAC issued separate licences for negotiating the sale, for preparatory steps and, still pending, for completion. A licence can also require the proceeds to be paid into a blocked account.' },
+      { question: 'Does the Russian 35% exit contribution apply when a Russian owner sells a Serbian company?', answer: 'Published sources describe the 60% discount and 35% contribution for sales of Russian companies by investors from unfriendly states. We found no source applying them to the sale of a foreign subsidiary, but a permit under Decree 81 may still be required.' },
+    ],
+  },
+];
+
+export const sanctionsSr: Article[] = [
+  {
+    slug: 'sanctions-and-ma-in-serbia',
+    date: '2026-11-28',
+    author: 'alexey-kichaykin',
+    title: 'Sankcije i prodaja firmi u Srbiji: pouke NIS-a',
+    description:
+      'Srbija nije uvela sankcije EU Rusiji, ali američka, evropska i britanska pravila odlučuju o transakcijama u Srbiji. Slučaj NIS-a i šta proveriti pre potpisa.',
+    keywords: [
+      'sankcije i akvizicije Srbija',
+      'NIS sankcije',
+      'OFAC pravilo 50 odsto',
+      'sankcijska provera',
+      'rusko vlasništvo Srbija',
+      'NIS MOL',
+    ],
+    cover: {
+      src: '/images/team/alexey-kichaykin-hefestos-capital.jpg',
+      alt: 'Alexey Kichaykin, izvršni direktor Hefestos Capital-a',
+      caption: 'Alexey Kichaykin, izvršni direktor Hefestos Capital-a.',
+      person: 'alexey-kichaykin',
+    },
+    body: [
+      { kind: 'p', text: 'Srbija se nije uskladila sa restriktivnim merama EU prema Rusiji. Izveštaj Evropske komisije o Srbiji za 2026, objavljen 4. novembra 2026, navodi da je usklađenost sa spoljnopolitičkim odlukama EU 1. septembra 2026. iznosila 63%, u odnosu na 67% godinu ranije. Srpski sud neće poništiti ugovor zato što je jedna strana na listi EU ili SAD. To ne znači da su sankcije nebitne za transakcije u Srbiji. Kupci iz EU, kreditori i banke koje prenose evre i dolare primenjuju sopstvene režime, a srpska firma sa pogrešnim vlasnikom može da otkrije da niko ne može da je kupi, finansira niti joj plati.' },
+      { kind: 'h2', text: 'Šta se desilo sa NIS-om' },
+      { kind: 'p', text: 'Naftna industrija Srbije je najjasniji primer u regionu. Američko ministarstvo finansija je 10. januara 2025. stavilo Gazprom Njeft pod sankcije i NIS navelo u prilogu sa pogođenim zavisnim društvima. Usledile su skoro dve godine licenci, rokova i prodaje koja u trenutku pisanja još nije završena.' },
+      {
+        kind: 'table',
+        caption: 'NIS pod američkim sankcijama: glavni datumi',
+        head: ['Datum', 'Događaj'],
+        rows: [
+          ['10. 1. 2025', 'OFAC stavlja Gazprom Njeft pod sankcije; NIS je naveden među zavisnim društvima'],
+          ['januar–oktobar 2025', 'Niz OFAC licenci omogućava NIS-u da radi; peta važi do 27. avgusta, zatim slede odlaganja do 1. pa do 8. oktobra'],
+          ['9. 10. 2025', 'Sankcije stupaju na snagu u punom obimu, prema pisanju medija'],
+          ['decembar 2025', 'Rafinerija u Pančevu staje pošto prestaju isporuke sirove nafte preko JANAF-a'],
+          ['31. 12. 2025', 'OFAC odobrava rad do 23. januara 2026; proizvodnja se nastavlja posle 36 dana'],
+          ['19. 1. 2026', 'MOL potpisuje obavezujući predugovor za 56,15% ruskih vlasnika; Srbija treba da dobije još 5%'],
+          ['16. 6. 2026', 'MOL i Vlada Srbije potpisuju akcionarski ugovor, koji važi samo ako OFAC odobri prodaju'],
+          ['5. 11. 2026', 'OFAC odobrava MOL-u pripremne radnje do 28. februara 2027; za zaključenje je potrebno posebno odobrenje'],
+        ],
+        note: 'Izvori: saopštenja američkog ministarstva finansija, NIS-a, MOL-a i Vlade Srbije; Reuters, Interfax i Hydrocarbon Processing za datume licenci posle oktobra 2025. i zastoj rafinerije.',
+      },
+      { kind: 'p', text: 'Vlasnička struktura objašnjava zašto prodaja zavisi od odobrenja Vašingtona. Prema Interfaksu, Gazprom Njeft neposredno drži 44,85%, društvo JSC Intelligence, kojim upravlja Gazprom Capital, 11,3%, a Republika Srbija 29,87%. Pošto je NIS naveden u samoj američkoj odluci, za njegovu blokadu nije bilo potrebno računati procente. MOL je saopštio da sporazum sa Vladom Srbije još ne označava kraj procesa prodaje, a cena nije objavljena.' },
+      {
+        kind: 'bars',
+        title: 'Ko je vlasnik NIS-a',
+        unit: '%',
+        items: [
+          { label: 'Gazprom Njeft', value: 44.85 },
+          { label: 'Republika Srbija', value: 29.87 },
+          { label: 'JSC Intelligence (Gazprom Capital)', value: 11.3 },
+          { label: 'Ostali akcionari', value: 13.98 },
+        ],
+        note: 'Prema Interfaksu od 5. novembra 2026. Gazprom neposredno drži i jednu akciju.',
+      },
+      { kind: 'p', text: 'Poslovna pouka je u rokovima. Od sankcija do kupčevog potpisa na predugovoru prošlo je dvanaest meseci, a od tada još skoro jedanaest bez zaključenja. U tom periodu rafinerija je stajala 36 dana, a kompanija je radila na licencama od po nekoliko nedelja. Svaka srpska firma čiji bi akcionar mogao da bude stavljen pod sankcije nosi neku verziju ovog rizika, bez obzira na to da li neko pregovara o njenoj kupovini.' },
+      { kind: 'h2', text: 'Tri testa vlasništva' },
+      { kind: 'p', text: 'Firma ne mora da bude na listi da bi bila blokirana. Svaki režim proširuje sankcije na društva koja njegovi ciljevi poseduju ili kontrolišu, a testovi se razlikuju na način koji je bitan kada je vlasništvo podeljeno.' },
+      {
+        kind: 'table',
+        caption: 'Kada se firma smatra delom lica pod sankcijama',
+        head: ['Režim', 'Vlasništvo', 'Kontrola'],
+        rows: [
+          ['SAD (OFAC)', '50% ili više, zbirno u vlasništvu jednog ili više blokiranih lica', 'Sama kontrola ne aktivira pravilo od 50%, ali OFAC po tom osnovu može posebno da odredi sankcije'],
+          ['Evropska unija', '50% ili više vlasničkih prava ili većinski interes; udeli više lica sa liste se sabiraju', 'Pravo imenovanja većine uprave ili stvarni dominantni uticaj'],
+          ['Ujedinjeno Kraljevstvo', 'Više od 50% udela ili glasačkih prava, ili pravo imenovanja većine uprave', 'Kada je razumno očekivati da se poslovi firme vode po želji lica pod sankcijama'],
+        ],
+        note: 'Izvori: OFAC, pitanja i odgovori o pravilu od 50%; Savet EU, najbolje prakse za restriktivne mere (dok. 11623/24, 3. jul 2024, pravno neobavezujuće); britanska Russia (Sanctions) (EU Exit) Regulations 2019, pravilo 7.',
+      },
+      { kind: 'p', text: 'Sabiranje udela je mesto gde provera najčešće greši. Dva akcionara pod sankcijama sa 30% i 25% pojedinačno ne prelaze prag, ali po američkom i evropskom pristupu firma se smatra njihovom. Evropski i britanski test kontrole idu i dalje: akcionar sa 20% i pravom da imenuje upravu može biti dovoljan.' },
+      { kind: 'h2', text: 'Zašto ih primenjuje i zemlja koja se nije uskladila' },
+      { kind: 'p', text: 'Srpske banke izmiruju plaćanja u evrima i dolarima preko korespondentskih banaka u EU i SAD i taj pristup čuvaju tako što te režime primenjuju na sopstvene klijente. Od izvršne naredbe 14114 iz decembra 2023. OFAC može da odseče i strane banke koje obavljaju značajne transakcije povezane sa ruskom vojnom industrijom, pa su službe za usklađenost opreznije nego što same liste zahtevaju. Na strani kupca, član 8a Uredbe EU 833/2014, dodat u junu 2024, obavezuje matična društva iz EU da ulože najbolje napore da njihova zavisna društva van EU ne podrivaju sankcije. Srpska ćerka nemačke ili austrijske grupe kupuje po pravilima svoje matice.' },
+      { kind: 'h2', text: 'Šta proveriti pre potpisivanja' },
+      { kind: 'ul', items: [
+        'Ceo vlasnički lanac ciljne firme i druge strane, do fizičkih lica, proveren prema listama SAD, EU i Ujedinjenog Kraljevstva, uz sabiranje udela povezanih lica.',
+        'Prava imenovanja uprave, akcionarske ugovore i fiducijarne aranžmane, jer ih evropski i britanski test kontrole uzimaju u obzir.',
+        'Da li prihodi i snabdevanje ciljne firme zavise od strane pod sankcijama, kao što je NIS zavisio od nafte isporučene preko JANAF-a.',
+        'Kako će cena biti plaćena: u kojoj valuti, preko kojih banaka i da li su te banke potvrdile da će plaćanje sprovesti.',
+        'Izjave o sankcijskom statusu na dan potpisivanja i na dan zaključenja, i pravo raskida ako neka strana u međuvremenu dospe pod sankcije.',
+      ] },
+      { kind: 'p', text: 'Kako se ove provere menjaju kada je sam prodavac u ruskom vlasništvu, uključujući odobrenja koja mogu biti potrebna u Rusiji, tema je teksta o [kupovini od prodavca u ruskom vlasništvu](insights/buying-from-a-russian-owned-seller-serbia).' },
+      { kind: 'h2', text: 'Gde dalje' },
+      { kind: 'links', items: [
+        { label: 'Kupovina od prodavca u ruskom vlasništvu', to: 'insights/buying-from-a-russian-owned-seller-serbia' },
+        { label: 'Dubinska analiza: šta kupci proveravaju', to: 'insights/due-diligence-what-buyers-look-for' },
+        { label: 'Kapital iz Zaliva u Srbiji', to: 'insights/gulf-investment-in-serbia' },
+        { label: 'M&A savetovanje u Srbiji', to: 'ma-advisory-serbia' },
+      ] },
+      { kind: 'p', text: 'Tekst odražava javno dostupne informacije na dan 2. decembra 2026. i nije pravni savet. Sankcijska pravila i licence se često menjaju; svaka transakcija zahteva posebnu proveru sa advokatima za sankcije u relevantnim jurisdikcijama.' },
+    ],
+    faq: [
+      { question: 'Da li je Srbija uvela sankcije EU prema Rusiji?', answer: 'Nije. Izveštaj Evropske komisije o Srbiji za 2026. navodi da se Srbija nije uskladila sa restriktivnim merama EU prema Rusiji i Belorusiji, a ukupnu usklađenost sa spoljnopolitičkim odlukama EU na dan 1. septembra 2026. procenjuje na 63%.' },
+      { question: 'Šta je OFAC pravilo od 50 odsto?', answer: 'Firma koja je 50% ili više, neposredno ili posredno i zbirno, u vlasništvu jednog ili više blokiranih lica smatra se i sama blokiranom, čak i ako se ne nalazi na listi.' },
+      { question: 'Da li je prodaja NIS-a MOL-u završena?', answer: 'Nije, na dan 2. decembra 2026. MOL je 19. januara 2026. potpisao obavezujući predugovor, a OFAC je 5. novembra 2026. odobrio pripremne radnje do 28. februara 2027. Za zaključenje je potrebno posebno odobrenje OFAC-a.' },
+    ],
+  },
+  {
+    slug: 'buying-from-a-russian-owned-seller-serbia',
+    date: '2026-12-02',
+    author: 'alexey-kichaykin',
+    title: 'Kupovina firme od prodavca u ruskom vlasništvu',
+    description:
+      'Šta kupac proverava kada je prodavac srpske firme u ruskom vlasništvu: sankcije, pravila EU i banaka, OFAC licence, odobrenje u Rusiji i ugovor.',
+    keywords: [
+      'kupovina firme ruski vlasnik',
+      'izlazak ruskih investitora Srbija',
+      'OFAC licenca akvizicija',
+      'Uredba 81 odobrenje Rusija',
+      'sankcijske odredbe ugovor o kupoprodaji',
+      'Sberbank Srbija AIK Banka',
+    ],
+    cover: {
+      src: '/images/team/alexey-kichaykin-sankcije.jpg',
+      alt: 'Alexey Kichaykin, izvršni direktor Hefestos Capital-a',
+      caption: 'Alexey Kichaykin, izvršni direktor Hefestos Capital-a.',
+      person: 'alexey-kichaykin',
+    },
+    body: [
+      { kind: 'p', text: 'Od 2022. nekoliko firmi u ruskom vlasništvu u regionu promenilo je vlasnika ili je to pokušalo. Narodna banka Srbije je 28. februara 2022. pokrenula restrukturiranje Sberbank Srbije i sutradan je prenela AIK Banci. Sberbankine banke u Sarajevu i Banjaluci prodate su u roku od nekoliko nedelja. NIS ima kupca od januara 2026. i još čeka američko odobrenje. U novembru 2026. konzorcijum predvođen Eldridgeom dogovorio je kupovinu Lukoilove međunarodne imovine, takođe uz odobrenje OFAC-a. Prodavac u ruskom vlasništvu nije nužno i prodavac pod sankcijama, ali kupac prolazi kroz drugačiji skup provera, a rokovi zavise od organa na koje nijedna strana ne utiče.' },
+      {
+        kind: 'timeline',
+        title: 'Od sankcija do prodaje: tri slučaja iz regiona',
+        unit: 'meseci',
+        items: [
+          { label: 'Sberbank Srbija: restrukturiranje i prodaja AIK Banci', start: 0, end: 0.1 },
+          { label: 'NIS: od sankcija do predugovora sa MOL-om', start: 0, end: 12 },
+          { label: 'NIS: od predugovora, još bez zaključenja', start: 12, end: 23 },
+          { label: 'Lukoilova međunarodna imovina: od sankcija do dogovora', start: 0, end: 13 },
+        ],
+        note: 'Meseci od sankcija (NIS: 10. januar 2025; Lukoil: 22. oktobar 2025) do 2. decembra 2026. Prenos Sberbank Srbije trajao je jedan dan. NIS i Lukoil čekaju odobrenje OFAC-a.',
+      },
+      { kind: 'h2', text: 'Prvo pitanje: da li je prodavac pod sankcijama' },
+      { kind: 'p', text: 'Odgovor daje vlasnički lanac, proveren prema listama SAD, EU i Ujedinjenog Kraljevstva, uz sabiranje udela lica pod sankcijama i proveru prava kontrole. Tri testa su uporedno prikazana u tekstu o [sankcijama i prodaji firmi u Srbiji](insights/sanctions-and-ma-in-serbia). Ako je rezultat jasno negativan, transakcija ide kao redovna akvizicija sa dodatnim proverama. Ako je pozitivan ili nejasan, ništa ne treba potpisivati pre mišljenja advokata za sankcije.' },
+      { kind: 'h2', text: 'Prodavac koji nije pod sankcijama' },
+      { kind: 'p', text: 'I tada tri stvari traže pažnju. Kupac iz EU, ili srpska ćerka grupe iz EU, vezan je Uredbom 833/2014: član 5aa zabranjuje transakcije sa društvom van EU koje je u više od 50% vlasništva ruskih kompanija povezanih sa državom navedenih u Prilogu XIX, među kojima je i Gazprom Njeft, a član 8a obavezuje matice iz EU da njihova zavisna društva van EU ne podrivaju sankcije. Drugo, plaćanje: banka koja za ruskog akcionara prima cenu sprovešće sopstvenu proveru klijenta, a od izvršne naredbe 14114 strane banke rizikuju američke mere za značajne transakcije povezane sa ruskom vojnom industrijom. Kupac pre potpisivanja treba da zna koja banka plaća, koja prima i da su obe prihvatile transakciju. Treće, status prodavca može da se promeni između potpisivanja i zaključenja, što ugovor mora da reši.' },
+      { kind: 'h2', text: 'Prodavac koji je pod sankcijama' },
+      { kind: 'p', text: 'Tada je za transakciju potrebna licenca, a slučaj NIS-a pokazuje da OFAC licence izdaje u fazama. Prva je dozvolila pregovore o prodaji i produžavana je više puta, poslednji put do 11. decembra 2026. Druga, izdata MOL-u 5. novembra 2026, dozvoljava pripremne radnje do 28. februara 2027. i izričito ne dozvoljava zaključenje, za koje je potrebno posebno odobrenje. Za prodaju NIS-ovih zavisnih društava u Bugarskoj i Rumuniji OFAC je, prema pisanju medija iz novembra 2026, izdao licencu pod uslovom da novac od prodaje ide na blokirani račun u SAD. Prodavac koji računa na novac treba prvo da pročita taj uslov.' },
+      { kind: 'h2', text: 'Odobrenje u Rusiji' },
+      { kind: 'p', text: 'Uredba br. 81 od 1. marta 2022. propisuje da ruski rezidenti moraju da dobiju dozvolu Vladine komisije za transakcije sa licima iz „neprijateljskih” država kojima se stiče svojina na hartijama od vrednosti ili nepokretnostima. Odredba o hartijama od vrednosti nije ograničena na ruske izdavaoce, a MOL-ova licenca iz novembra 2026. izričito obuhvata pribavljanje dozvola ruske vlade za NIS. Javni izvori ne daju odgovor na pitanje da li se uredba primenjuje na svaku prodaju srpske firme koju ruski vlasnik prodaje kupcu iz EU, a udeo u srpskom d.o.o. nije hartija od vrednosti. To pitanje ruski advokat treba da reši na početku, jer rokovi Komisije nisu u rukama strana.' },
+      { kind: 'p', text: 'Stroži uslovi izlaska koji se često navode, popust od najmanje 60% i doprinos ruskom budžetu od najmanje 35% tržišne vrednosti od oktobra 2024, u objavljenim izvorima opisani su za prodaju ruskih kompanija od strane investitora iz neprijateljskih država. Nismo našli izvor koji ih primenjuje na prodaju stranog zavisnog društva od strane ruskog vlasnika.' },
+      { kind: 'h2', text: 'Šta ulazi u ugovor' },
+      {
+        kind: 'table',
+        caption: 'Sankcijske odredbe pri kupovini od prodavca u ruskom vlasništvu',
+        head: ['Odredba', 'Svrha'],
+        rows: [
+          ['Izjava prodavca o celom vlasničkom lancu i sankcijskom statusu', 'Kupac ima zahtev ako je provera počivala na netačnim podacima'],
+          ['Ponavljanje te izjave na dan zaključenja', 'Pokriva sankcije uvedene između potpisivanja i zaključenja'],
+          ['Uslovi: OFAC ili druge licence, odobrenje u Rusiji ako je potrebno, odobrenje koncentracije', 'Zaključenje tek kada se saglase svi organi'],
+          ['Krajnji rok sa prostorom za produženja licenci', 'NIS-ove licence trajale su od jednog do pet meseci'],
+          ['Način plaćanja: valuta, banke, eskrou, blokirani račun ako ga licenca traži', 'Cena zaista može da se plati i primi'],
+          ['Pravo raskida ako strana dospe pod sankcije', 'Druga strana može da izađe bez povrede ugovora'],
+        ],
+      },
+      { kind: 'h2', text: 'Gde dalje' },
+      { kind: 'links', items: [
+        { label: 'Sankcije i prodaja firmi u Srbiji: pouke NIS-a', to: 'insights/sanctions-and-ma-in-serbia' },
+        { label: 'Ugovor o kupoprodaji: garancije, eskrou i korekcije cene', to: 'insights/sale-agreement-warranties-escrow-price-adjustments' },
+        { label: 'Prijava koncentracije Komisiji', to: 'insights/merger-control-filing-in-serbia' },
+        { label: 'Kako kupiti firmu: proces akvizicije', to: 'insights/how-to-buy-a-company-acquisition-process' },
+      ] },
+      { kind: 'p', text: 'Tekst odražava javno dostupne informacije na dan 2. decembra 2026. i nije pravni savet. Svaka transakcija sa stranom u ruskom vlasništvu zahteva savet advokata za sankcije u relevantnim jurisdikcijama i, kada može biti potrebno odobrenje u Rusiji, ruskog advokata.' },
+    ],
+    faq: [
+      { question: 'Da li se srpska firma može kupiti od ruskog vlasnika?', answer: 'Može, ako ni prodavac ni njegovi vlasnici nisu pod sankcijama ili ako se pribave potrebne licence. Kupac proverava ceo vlasnički lanac, potvrđuje da plaćanje može da prođe kroz banke koje u njemu učestvuju i proverava da li je potrebno odobrenje u Rusiji.' },
+      { question: 'Kako izgleda OFAC licenca za akviziciju?', answer: 'U slučaju NIS-a OFAC je izdao posebne licence za pregovore o prodaji, za pripremne radnje i, što još nije izdato, za zaključenje. Licenca može da zahteva i da se novac od prodaje uplati na blokirani račun.' },
+      { question: 'Da li se ruski doprinos od 35% plaća kada ruski vlasnik prodaje srpsku firmu?', answer: 'Objavljeni izvori opisuju popust od 60% i doprinos od 35% za prodaju ruskih kompanija od strane investitora iz neprijateljskih država. Nismo našli izvor koji ih primenjuje na prodaju stranog zavisnog društva, ali dozvola po Uredbi 81 i dalje može biti potrebna.' },
+    ],
+  },
+];

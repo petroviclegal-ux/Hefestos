@@ -8,13 +8,12 @@ import { JsonLd } from '@/components/JsonLd';
 import { buildMetadata } from '@/lib/seo';
 import { profilePageSchema } from '@/lib/structured-data';
 import { getContent } from '@/lib/content';
-import { getArticles } from '@/lib/insights';
+import { getArticles, articleAuthor } from '@/lib/insights';
 import { getMessages, href } from '@/lib/i18n';
 import {
   LOCALES,
   NAV_PATHS,
   DEFAULT_LOCALE,
-  DEFAULT_AUTHOR,
   PERSON_PROFILES,
   isLocale,
   type Locale,
@@ -44,6 +43,7 @@ const PHOTOS = {
   mindClub: '/images/team/stefan-petrovic-legal-mind-club-2026.jpg',
   proForum: '/images/team/stefan-petrovic-legal-pro-forum-2025.jpg',
   panel: '/images/team/stefan-petrovic-panel-legal-pro-forum.jpg',
+  standing: '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg',
 };
 
 type Copy = {
@@ -76,6 +76,11 @@ const COPY: Record<Locale, Copy> = {
     portraitAlt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u',
     portraitCaption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
     gallery: [
+      {
+        src: PHOTOS.standing,
+        alt: 'Stefan Petrović, advokat i partner, ispred zbirke starih akcija',
+        caption: 'Stefan Petrović ispred zbirke starih srpskih akcija.',
+      },
       {
         src: PHOTOS.mindClub,
         alt: 'Stefan Petrović govori na panelu Legal Mind Club 2026',
@@ -117,6 +122,11 @@ const COPY: Record<Locale, Copy> = {
     portraitAlt: 'Stefan Petrović, lawyer and partner at Hefestos Capital',
     portraitCaption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
     gallery: [
+      {
+        src: PHOTOS.standing,
+        alt: 'Stefan Petrović, lawyer and partner, in front of a collection of historic share certificates',
+        caption: 'Stefan Petrović in front of the collection of historic Serbian share certificates.',
+      },
       {
         src: PHOTOS.mindClub,
         alt: 'Stefan Petrović speaking on a Legal Mind Club 2026 panel',
@@ -175,9 +185,7 @@ export default function StefanPetrovicPage({ params }: { params: { locale: strin
   if (!person) notFound();
 
   const path = href(locale, PROFILE.path);
-  const signed = getArticles(locale).filter(
-    (a) => !a.about && a.byline !== false && DEFAULT_AUTHOR === (SLUG as string),
-  );
+  const signed = getArticles(locale).filter((a) => articleAuthor(a) === SLUG);
   const interview = getArticles(locale).find((a) => a.about?.slug === SLUG);
 
   return (
@@ -263,7 +271,7 @@ export default function StefanPetrovicPage({ params }: { params: { locale: strin
                 <img
                   src={g.src}
                   alt={g.alt}
-                  className={`w-full object-cover ${g.src === PHOTOS.desk ? 'aspect-[3/2] object-top' : 'aspect-[3/2]'}`}
+                  className={`w-full object-cover ${g.src === PHOTOS.desk || g.src === PHOTOS.standing ? 'aspect-[3/2] object-top' : 'aspect-[3/2]'}`}
                   loading="lazy"
                   decoding="async"
                 />

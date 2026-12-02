@@ -33,6 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { segment: NAV_PATHS.sectors, priority: 0.7, changeFrequency: 'yearly' },
     { segment: NAV_PATHS.management, priority: 0.7, changeFrequency: 'yearly' },
     { segment: 'management/stefan-petrovic', priority: 0.7, changeFrequency: 'monthly' },
+    { segment: 'management/alexey-kichaykin', priority: 0.6, changeFrequency: 'monthly' },
+    { segment: 'management/samir-shalabi', priority: 0.6, changeFrequency: 'monthly' },
     { segment: NAV_PATHS.insights, priority: 0.8, changeFrequency: 'weekly' },
     { segment: NAV_PATHS.contact, priority: 0.6, changeFrequency: 'yearly' },
   ];

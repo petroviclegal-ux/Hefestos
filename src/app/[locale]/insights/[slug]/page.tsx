@@ -8,7 +8,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { CTALink } from '@/components/ui';
 import { buildMetadata } from '@/lib/seo';
 import { articleSchema, faqSchema } from '@/lib/structured-data';
-import { getArticle, relatedArticles, allArticleSlugs } from '@/lib/insights';
+import { getArticle, relatedArticles, allArticleSlugs, articleAuthor } from '@/lib/insights';
 import { ArticleBody, RichText, plainText } from '@/components/ArticleBlocks';
 import { getMessages, href } from '@/lib/i18n';
 import { getContent } from '@/lib/content';
@@ -16,7 +16,6 @@ import {
   LOCALES,
   NAV_PATHS,
   DEFAULT_LOCALE,
-  DEFAULT_AUTHOR,
   PERSON_PROFILES,
   isLocale,
   type Locale,
@@ -64,8 +63,8 @@ export default function ArticlePage({ params }: { params: { locale: string; slug
    */
   const bodyFigure = a.cover?.caption ? a.cover : undefined;
 
-  // Signed by DEFAULT_AUTHOR unless the article opts out or is an interview.
-  const authorSlug = !a.about && a.byline !== false ? DEFAULT_AUTHOR : undefined;
+  // Signed by the article's author (DEFAULT_AUTHOR unless set); none for interviews.
+  const authorSlug = articleAuthor(a);
   const authorPerson = authorSlug
     ? getContent(locale).management.people.find((p) => p.slug === authorSlug)
     : undefined;
