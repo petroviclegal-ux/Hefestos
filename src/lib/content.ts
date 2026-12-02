@@ -324,11 +324,12 @@ const en: SiteContent = {
       {
         slug: 'stefan-petrovic',
         name: 'Stefan Petrović',
-        role: 'Partner',
+        role: 'Lawyer and Partner',
         photo: '/images/team/stefan-petrovic.jpg',
         bio: [
-          'Stefan Petrović is a Partner at Hefestos Capital, focusing on mergers and acquisitions and special situations.',
-          'He advises clients across the full transaction lifecycle — from origination and structuring through negotiation and closing — with particular experience in complex, time-sensitive mandates.',
+          'Stefan Petrović is a lawyer and a Partner at Hefestos Capital, focusing on mergers and acquisitions and special situations. He is also a partner at the Belgrade law firm PGP Legal.',
+          'He advises clients across the full transaction lifecycle, from origination and structuring through negotiation and closing, with particular experience in complex mandates on short timetables.',
+          'He graduated from the University of Belgrade Faculty of Law.',
         ],
       },
       {
@@ -639,11 +640,12 @@ const sr: SiteContent = {
       {
         slug: 'stefan-petrovic',
         name: 'Stefan Petrović',
-        role: 'Partner',
+        role: 'Advokat i partner',
         photo: '/images/team/stefan-petrovic.jpg',
         bio: [
-          'Stefan Petrović je Partner u Hefestos Capital-u, sa fokusom na spajanja i akvizicije (M&A) i specijalne situacije.',
-          'Savetuje klijente kroz ceo životni ciklus transakcije — od iniciranja i strukturiranja, preko pregovaranja do zatvaranja — sa posebnim iskustvom u složenim, vremenski osetljivim mandatima.',
+          'Stefan Petrović je advokat i partner u Hefestos Capital-u, sa fokusom na spajanja i akvizicije (M&A) i specijalne situacije. Partner je i u advokatskoj kancelariji PGP Legal u Beogradu.',
+          'Savetuje klijente kroz ceo tok transakcije, od iniciranja i strukturiranja, preko pregovora, do zatvaranja, sa posebnim iskustvom u složenim mandatima sa kratkim rokovima.',
+          'Diplomirao je na Pravnom fakultetu Univerziteta u Beogradu.',
         ],
       },
       {

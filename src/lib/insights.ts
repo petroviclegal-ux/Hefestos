@@ -78,7 +78,23 @@ export type Article = {
    * portrait of a named person, for instance. A caption also renders the image
    * as a figure at the top of the article body.
    */
-  cover?: { src: string; alt: string; caption?: string };
+  cover?: {
+    src: string;
+    alt: string;
+    caption?: string;
+    /**
+     * Slug of the person shown in the photograph, as in content.ts. Emitted
+     * as the ImageObject's `about`, which ties the picture to that person's
+     * entity rather than leaving it as decoration on a page naming them.
+     */
+    person?: string;
+  };
+  /**
+   * Articles are signed by DEFAULT_AUTHOR (site.ts). Set to false for firm
+   * publications that nobody signs personally, such as a market review.
+   * Interviews (`about`) never carry a byline.
+   */
+  byline?: false;
   /**
    * For an interview: the person the article is about. `slug` must match that
    * person's slug in content.ts, which is what ties the cover photograph here
@@ -136,7 +152,7 @@ const en: Article[] = [
   },
   {
     slug: 'what-does-an-ma-advisor-do',
-    date: '2026-02-10',
+    date: '2026-01-27',
     title: 'What an M&A Advisor Does, and When to Hire One',
     description:
       'M&A advisors guide companies through mergers, acquisitions and capital raises. Here is what they do and when engaging one pays for itself.',
@@ -169,7 +185,7 @@ const en: Article[] = [
   },
   {
     slug: 'how-to-value-a-business',
-    date: '2026-03-05',
+    date: '2026-02-10',
     updated: '2026-11-25',
     title: 'How to Value a Business: Methods, Example and Cost',
     description:
@@ -250,7 +266,7 @@ const en: Article[] = [
   },
   {
     slug: 'prepare-company-for-sale',
-    date: '2026-04-02',
+    date: '2026-02-25',
     title: 'How to Prepare Your Company for Sale',
     description:
       'The preparation that happens before a company goes to market often determines the final price. Here is what to get right, and when to start.',
@@ -282,7 +298,7 @@ const en: Article[] = [
   },
   {
     slug: 'due-diligence-what-buyers-look-for',
-    date: '2026-05-06',
+    date: '2026-03-11',
     updated: '2026-11-25',
     title: 'Due Diligence When Selling a Company: What Buyers Check',
     description:
@@ -340,7 +356,7 @@ const en: Article[] = [
   },
   {
     slug: 'sell-side-vs-buy-side',
-    date: '2026-05-20',
+    date: '2026-03-25',
     title: 'Sell-Side vs. Buy-Side M&A: What’s the Difference?',
     description:
       'Sell-side and buy-side advisory sit on opposite ends of a transaction. Understanding each clarifies what an adviser actually does for you.',
@@ -359,7 +375,7 @@ const en: Article[] = [
   },
   {
     slug: 'how-long-to-sell-a-company',
-    date: '2026-06-10',
+    date: '2026-04-08',
     updated: '2026-11-25',
     title: 'How Long Does It Take to Sell a Company? Phases and Timing',
     description:
@@ -422,7 +438,7 @@ const en: Article[] = [
   },
   {
     slug: 'earn-outs-explained',
-    date: '2026-06-24',
+    date: '2026-04-22',
     title: 'Earn-Outs Explained: Bridging the Valuation Gap',
     description:
       'When buyer and seller disagree on value, an earn-out can bridge the gap — tying part of the price to future performance. Here is how they work.',
@@ -445,7 +461,7 @@ const en: Article[] = [
   },
   {
     slug: 'growth-capital-equity-vs-debt',
-    date: '2026-07-08',
+    date: '2026-05-06',
     title: 'Financing Growth: Equity or Debt?',
     description:
       'Growing companies can raise equity, debt, or a mix of both. Each has a cost and a consequence. Here is how to think about the choice.',
@@ -463,7 +479,7 @@ const en: Article[] = [
   },
   {
     slug: 'how-to-choose-an-ma-advisor',
-    date: '2026-07-22',
+    date: '2026-05-20',
     updated: '2026-11-25',
     title: 'How to Choose an M&A Adviser to Sell Your Company',
     description:
@@ -475,7 +491,12 @@ const en: Article[] = [
       'business broker vs M&A adviser',
       'investment bank',
     ],
-    cover: { src: '/images/insights/choose-advisor.jpg', alt: '' },
+    cover: {
+      src: '/images/team/stefan-petrovic-legal-mind-club-2026.jpg',
+      alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital, speaking on a Legal Mind Club 2026 panel',
+      caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital, on a Legal Mind Club 2026 panel.',
+      person: 'stefan-petrovic',
+    },
     body: [
       { kind: 'p', text: 'A sell-side adviser runs a transaction the owner does once in a lifetime and the buyer often does several times a year. That gap in experience is why the adviser exists, and it is also the test for choosing one: how much of the buyer’s experience and negotiating position the adviser can make up for on the seller’s side. This article sets out who offers the role, how they differ and what to check before signing a mandate.' },
       { kind: 'h2', text: 'Who offers to sell your company' },
@@ -528,6 +549,7 @@ const en: Article[] = [
   },
   {
     slug: 'ma-market-review-h1-2026',
+    byline: false,
     date: '2026-08-03',
     title: 'M&A Market Review, H1 2026: Southeast Europe',
     description:
@@ -629,7 +651,7 @@ const en: Article[] = [
   },
   {
     slug: 'selling-a-family-business',
-    date: '2026-08-18',
+    date: '2026-06-17',
     title: 'Selling a Family Business: Succession and Sale',
     description:
       'Selling a family business is not only a transaction but a transition. Here is how to balance value and legacy — and prepare for both.',
@@ -664,7 +686,7 @@ const en: Article[] = [
   },
   {
     slug: 'how-much-does-it-cost-to-sell-a-company',
-    date: '2026-08-18',
+    date: '2026-06-03',
     title: 'How Much Does It Cost to Sell a Company? M&A Fees Explained',
     description:
       'Retainers, success fees, legal and due diligence costs — what selling a business actually costs, and how to structure fees so incentives are aligned.',
@@ -703,7 +725,7 @@ const en: Article[] = [
   },
   {
     slug: 'restructuring-or-selling-a-company-under-pressure',
-    date: '2026-08-24',
+    date: '2026-06-30',
     title: 'Restructuring or Selling a Company Under Pressure',
     description:
       'Refinancing, recapitalisation, a partial sale or a full exit: the realistic options for a company under pressure, and why acting early pays.',
@@ -785,7 +807,7 @@ const en: Article[] = [
   },
   {
     slug: 'sale-agreement-warranties-escrow-price-adjustments',
-    date: '2026-08-28',
+    date: '2026-08-11',
     title: 'The Sale Agreement: Warranties, Escrow and Price Adjustments',
     description:
       'The headline price is agreed early; what reaches the seller gets settled in the agreement. A guide to the price bridge, warranties and escrow.',
@@ -844,7 +866,7 @@ const en: Article[] = [
   },
   {
     slug: 'how-to-buy-a-company-acquisition-process',
-    date: '2026-08-30',
+    date: '2026-08-19',
     title: 'How to Buy a Company: Running a Disciplined Acquisition',
     description:
       'Buy-side M&A: the acquisition thesis, approaching targets that are not for sale, diligence that earns its cost, and price discipline.',
@@ -891,7 +913,7 @@ const en: Article[] = [
   },
   {
     slug: 'corporate-finance-advisory-explained',
-    date: '2026-08-31',
+    date: '2026-07-14',
     title: 'Corporate Finance Advisory: What It Covers',
     description:
       'What corporate finance decides: investment, funding and returns to owners, and the trigger events that make a company reach for an adviser.',
@@ -997,7 +1019,7 @@ const en: Article[] = [
   },
   {
     slug: 'working-capital-as-a-source-of-cash',
-    date: '2026-09-03',
+    date: '2026-07-28',
     title: 'Working Capital as a Source of Cash',
     description:
       'How much cash sits trapped in stock and receivables, how the cash conversion cycle is measured, and which measures release it without new borrowing.',
@@ -1086,7 +1108,7 @@ const en: Article[] = [
   },
   {
     slug: 'buying-out-of-bankruptcy-what-you-get',
-    date: '2026-09-14',
+    date: '2026-09-11',
     title: 'Buying Out of Bankruptcy: What the Buyer Actually Gets',
     description:
       'Why the price is lower in a bankruptcy sale, what is and is not included, how the auction runs, and the checks a buyer must complete before paying a deposit.',
@@ -1322,7 +1344,7 @@ const en: Article[] = [
   },
   {
     slug: 'letter-of-intent-what-binds-you',
-    date: '2026-10-30',
+    date: '2026-10-21',
     title: 'The Letter of Intent: What Binds You and What Does Not',
     description:
       'Which provisions of a letter of intent actually bind, why exclusivity is the expensive concession, and what must be in the text before signing.',
@@ -1372,7 +1394,7 @@ const en: Article[] = [
   },
   {
     slug: 'confidentiality-agreement-in-a-sale-process',
-    date: '2026-11-10',
+    date: '2026-11-04',
     title: 'The Confidentiality Agreement in a Sale Process',
     description:
       'Which NDA provisions actually protect a seller, why the non-solicit often matters more than confidentiality itself, and how disclosure is staged.',
@@ -1461,7 +1483,7 @@ const sr: Article[] = [
   },
   {
     slug: 'what-does-an-ma-advisor-do',
-    date: '2026-02-10',
+    date: '2026-01-27',
     title: 'Šta radi M&A savetnik i kada ga angažovati',
     description:
       'M&A savetnici vode kompanije kroz spajanja, akvizicije i prikupljanje kapitala. Evo šta rade i kada se njihov angažman isplati.',
@@ -1494,7 +1516,7 @@ const sr: Article[] = [
   },
   {
     slug: 'how-to-value-a-business',
-    date: '2026-03-05',
+    date: '2026-02-10',
     updated: '2026-11-25',
     title: 'Procena vrednosti firme: metode, primer i cena procene',
     description:
@@ -1582,7 +1604,7 @@ const sr: Article[] = [
   },
   {
     slug: 'prepare-company-for-sale',
-    date: '2026-04-02',
+    date: '2026-02-25',
     title: 'Kako pripremiti firmu za prodaju',
     description:
       'Priprema koja prethodi izlasku na tržište često određuje konačnu cenu. Šta treba urediti na vreme i kada početi.',
@@ -1614,7 +1636,7 @@ const sr: Article[] = [
   },
   {
     slug: 'due-diligence-what-buyers-look-for',
-    date: '2026-05-06',
+    date: '2026-03-11',
     updated: '2026-11-25',
     title: 'Dubinska analiza (due diligence) pri prodaji firme',
     description:
@@ -1677,7 +1699,7 @@ const sr: Article[] = [
   },
   {
     slug: 'sell-side-vs-buy-side',
-    date: '2026-05-20',
+    date: '2026-03-25',
     title: 'Prodaja ili kupovina firme: razlika u ulozi savetnika',
     description:
       'Savetovanje na strani prodavca i na strani kupca nalaze se na suprotnim krajevima transakcije. Razumevanje razlike pojašnjava šta savetnik zaista radi za vas.',
@@ -1696,7 +1718,7 @@ const sr: Article[] = [
   },
   {
     slug: 'how-long-to-sell-a-company',
-    date: '2026-06-10',
+    date: '2026-04-08',
     updated: '2026-11-25',
     title: 'Koliko traje prodaja firme: faze i rokovi',
     description:
@@ -1760,7 +1782,7 @@ const sr: Article[] = [
   },
   {
     slug: 'earn-outs-explained',
-    date: '2026-06-24',
+    date: '2026-04-22',
     title: 'Earn-out klauzule: kako premostiti razliku u ceni',
     description:
       'Kada se kupac i prodavac ne slažu oko vrednosti, earn-out može da premosti razliku — vezujući deo cene za buduće rezultate. Evo kako funkcioniše.',
@@ -1783,7 +1805,7 @@ const sr: Article[] = [
   },
   {
     slug: 'growth-capital-equity-vs-debt',
-    date: '2026-07-08',
+    date: '2026-05-06',
     title: 'Finansiranje rasta: dokapitalizacija ili kredit',
     description:
       'Dokapitalizacija, bankarski kredit ili kombinacija. Šta svaki izvor finansiranja košta, šta traži zauzvrat i kako izabrati prema novčanom toku firme.',
@@ -1801,7 +1823,7 @@ const sr: Article[] = [
   },
   {
     slug: 'how-to-choose-an-ma-advisor',
-    date: '2026-07-22',
+    date: '2026-05-20',
     updated: '2026-11-25',
     title: 'Savetnik za prodaju firme: kako ga izabrati',
     description:
@@ -1814,7 +1836,12 @@ const sr: Article[] = [
       'biznis broker',
       'investiciona banka',
     ],
-    cover: { src: '/images/insights/choose-advisor.jpg', alt: '' },
+    cover: {
+      src: '/images/team/stefan-petrovic-legal-mind-club-2026.jpg',
+      alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u, govori na panelu Legal Mind Club 2026',
+      caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u, na panelu Legal Mind Club 2026.',
+      person: 'stefan-petrovic',
+    },
     body: [
       { kind: 'p', text: 'Savetnik za prodaju firme vodi posao koji vlasnik radi jednom u životu, a kupac često više puta godišnje. Ta razlika u iskustvu je razlog da savetnik uopšte postoji, i ujedno merilo po kome se bira: koliko od iskustva i pregovaračke pozicije kupca savetnik može da nadoknadi prodavcu. Ovaj tekst opisuje ko se nudi za tu ulogu, po čemu se razlikuju i šta proveriti pre potpisa mandata.' },
       { kind: 'h2', text: 'Ko se nudi kao savetnik za prodaju' },
@@ -1872,6 +1899,7 @@ const sr: Article[] = [
   },
   {
     slug: 'ma-market-review-h1-2026',
+    byline: false,
     date: '2026-08-03',
     title: 'Pregled tržišta M&A, prva polovina 2026',
     description:
@@ -1973,7 +2001,7 @@ const sr: Article[] = [
   },
   {
     slug: 'selling-a-family-business',
-    date: '2026-08-18',
+    date: '2026-06-17',
     title: 'Prodaja porodične firme: nasleđivanje i tranzicija',
     description:
       'Prodaja porodične firme nije samo transakcija, već i tranzicija. Evo kako uskladiti vrednost i nasleđe — i pripremiti se za oboje.',
@@ -2008,7 +2036,7 @@ const sr: Article[] = [
   },
   {
     slug: 'how-much-does-it-cost-to-sell-a-company',
-    date: '2026-08-18',
+    date: '2026-06-03',
     title: 'Koliko košta prodaja firme: naknade i troškovi',
     description:
       'Retainer, uspešnica, pravni troškovi i due diligence — koliko zaista košta prodaja kompanije i kako strukturirati naknade da interesi budu usklađeni.',
@@ -2047,7 +2075,7 @@ const sr: Article[] = [
   },
   {
     slug: 'restructuring-or-selling-a-company-under-pressure',
-    date: '2026-08-24',
+    date: '2026-06-30',
     title: 'Firma u blokadi ili dugovima: restrukturiranje ili prodaja',
     description:
       'Firma u blokadi ili sa dugovima ima više izlaza od stečaja. Refinansiranje, dokapitalizacija, prodaja, i zašto rana reakcija čuva vrednost.',
@@ -2129,7 +2157,7 @@ const sr: Article[] = [
   },
   {
     slug: 'sale-agreement-warranties-escrow-price-adjustments',
-    date: '2026-08-28',
+    date: '2026-08-11',
     title: 'Ugovor o prodaji udela u doo: garancije i cena',
     description:
       'Cena iz ponude dogovara se rano; ono što stigne na račun prodavca određuje se u ugovoru. Vodič kroz most cene, obrtni kapital, garancije prodavca i escrow.',
@@ -2188,7 +2216,7 @@ const sr: Article[] = [
   },
   {
     slug: 'how-to-buy-a-company-acquisition-process',
-    date: '2026-08-30',
+    date: '2026-08-19',
     title: 'Kako kupiti firmu: proces akvizicije',
     description:
       'M&A sa kupovne strane — akvizaciona teza, pristup kompanijama koje nisu na prodaju, dubinska analiza koja se isplati i disciplina u ceni.',
@@ -2235,7 +2263,7 @@ const sr: Article[] = [
   },
   {
     slug: 'corporate-finance-advisory-explained',
-    date: '2026-08-31',
+    date: '2026-07-14',
     title: 'Korporativne finansije: šta obuhvataju',
     description:
       'O čemu korporativne finansije zapravo odlučuju — ulaganja, izvori finansiranja i prinos vlasnicima — i povodi zbog kojih privatna firma poziva savetnika.',
@@ -2340,7 +2368,7 @@ const sr: Article[] = [
   },
   {
     slug: 'working-capital-as-a-source-of-cash',
-    date: '2026-09-03',
+    date: '2026-07-28',
     title: 'Obrtni kapital kao izvor gotovine u firmi',
     description:
       'Koliko novca stoji vezano u zalihama i potraživanjima, kako se meri ciklus konverzije gotovine i koje mere oslobađaju gotovinu bez novog zaduženja.',
@@ -2429,7 +2457,7 @@ const sr: Article[] = [
   },
   {
     slug: 'buying-out-of-bankruptcy-what-you-get',
-    date: '2026-09-14',
+    date: '2026-09-11',
     title: 'Kupovina iz stečaja: šta kupac zaista dobija',
     description:
       'Zašto je cena u stečaju niža, šta se kupuje a šta ne, kako teče nadmetanje i koje provere kupac mora da obavi pre nego što uplati depozit.',
@@ -2665,7 +2693,7 @@ const sr: Article[] = [
   },
   {
     slug: 'letter-of-intent-what-binds-you',
-    date: '2026-10-30',
+    date: '2026-10-21',
     title: 'Pismo o namerama: šta obavezuje a šta ne',
     description:
       'Koje odredbe pisma o namerama stvarno obavezuju, zašto je ekskluzivitet najskuplja stvar koju prodavac daje, i šta mora da uđe u tekst pre potpisa.',
@@ -2715,7 +2743,7 @@ const sr: Article[] = [
   },
   {
     slug: 'confidentiality-agreement-in-a-sale-process',
-    date: '2026-11-10',
+    date: '2026-11-04',
     title: 'Ugovor o poverljivosti kod prodaje firme',
     description:
       'Koje odredbe NDA zaista štite prodavca, zašto je zabrana preuzimanja ljudi često važnija od same poverljivosti, i kako se podaci otkrivaju po fazama.',

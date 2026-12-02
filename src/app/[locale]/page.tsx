@@ -262,7 +262,7 @@ export default function HomePage({ params }: { params: { locale: string } }) {
                   >
                     <div className="border-t border-ink/15 pt-6">
                       <p className="text-xs uppercase tracking-[0.14em] text-ink/45">
-                        {new Date(article.date).toLocaleDateString(isSr ? 'sr-RS' : 'en-GB', {
+                        {new Date(article.date).toLocaleDateString(isSr ? 'sr-Latn-RS' : 'en-GB', {
                           year: 'numeric',
                           month: 'long',
                         })}

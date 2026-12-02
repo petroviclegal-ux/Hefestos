@@ -107,6 +107,31 @@ export const LANDING_PATHS = {
   sellACompany: 'prodaja-firme',
 } as const;
 
+/**
+ * People with a profile page of their own. The profile is the page a search
+ * for the person's name should land on; the team page links to it and every
+ * article they sign carries a byline pointing at it.
+ *
+ * ACCURACY: `sameAs` lists only profiles the person has confirmed as theirs.
+ * A wrong entry tells Google a namesake is the same individual.
+ */
+export const PERSON_PROFILES: Record<
+  string,
+  { path: string; sameAs: readonly string[]; role: Record<Locale, string> }
+> = {
+  'stefan-petrovic': {
+    path: 'management/stefan-petrovic',
+    sameAs: [
+      'https://www.linkedin.com/in/stefan-petrovi%C4%87-19b670178/',
+      'https://pgplegal.rs/autor/stefan-petrovic/',
+    ],
+    role: { sr: 'advokat i partner', en: 'lawyer and partner' },
+  },
+};
+
+/** Who signs an article unless it says otherwise (see Article.byline). */
+export const DEFAULT_AUTHOR = 'stefan-petrovic';
+
 /** Maps a nav key to its (locale-prefixed) path segment. */
 export const NAV_PATHS: Record<NavKey, string> = {
   about: 'about',

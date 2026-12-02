@@ -9,7 +9,15 @@ import { personSchema } from '@/lib/structured-data';
 import { buildMetadata } from '@/lib/seo';
 import { getContent } from '@/lib/content';
 import { getMessages, href } from '@/lib/i18n';
-import { LOCALES, NAV_PATHS, DEFAULT_LOCALE, isLocale, type Locale } from '@/lib/site';
+import Link from 'next/link';
+import {
+  LOCALES,
+  NAV_PATHS,
+  DEFAULT_LOCALE,
+  PERSON_PROFILES,
+  isLocale,
+  type Locale,
+} from '@/lib/site';
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -53,7 +61,18 @@ export default function ManagementPage({ params }: { params: { locale: string } 
                 <div className="w-full max-w-[15rem]">
                   <TeamPhoto src={person.photo} name={person.name} />
                 </div>
-                <h2 className="mt-6 font-serif text-2xl text-ink">{person.name}</h2>
+                <h2 className="mt-6 font-serif text-2xl text-ink">
+                  {PERSON_PROFILES[person.slug] ? (
+                    <Link
+                      href={href(locale, PERSON_PROFILES[person.slug].path)}
+                      className="transition-colors hover:text-maroon"
+                    >
+                      {person.name}
+                    </Link>
+                  ) : (
+                    person.name
+                  )}
+                </h2>
                 <p className="mt-1 text-sm font-sans uppercase tracking-[0.16em] text-maroon">
                   {person.role}
                 </p>

@@ -79,7 +79,7 @@ export default function InsightsPage({ params }: { params: { locale: string } })
                   ) : null}
                   <div className="flex flex-1 flex-col p-8">
                     <time className="text-xs font-sans uppercase tracking-[0.16em] text-ink/45" dateTime={a.date}>
-                      {new Date(a.date).toLocaleDateString(isSr ? 'sr-RS' : 'en-GB', {
+                      {new Date(a.date).toLocaleDateString(isSr ? 'sr-Latn-RS' : 'en-GB', {
                         year: 'numeric',
                         month: 'long',
                       })}

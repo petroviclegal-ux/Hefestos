@@ -1,4 +1,4 @@
-import { site, type Locale } from './site';
+import { site, PERSON_PROFILES, type Locale } from './site';
 import { absoluteUrl } from './seo';
 import { getContent, type Faq } from './content';
 
@@ -118,7 +118,16 @@ export function articleSchema(input: {
    * individual instead of two namesakes.
    */
   about?: { slug: string; name: string; jobTitle: string };
+  /** Slug of the person the cover photograph shows, when it is not `about`. */
+  imagePerson?: string;
+  /**
+   * The person who signs the article. Emitted as a Person under the same
+   * `@id` as their profile and team entry, so every signed article adds to
+   * one individual rather than to an anonymous organisation byline.
+   */
+  author?: { slug: string; name: string; jobTitle: string; url: string; image?: string };
 }) {
+  const pictured = input.about?.slug ?? input.imagePerson;
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -134,9 +143,7 @@ export function articleSchema(input: {
               url: absoluteUrl(input.image),
               ...(input.imageCaption ? { caption: input.imageCaption } : {}),
               representativeOfPage: true,
-              ...(input.about
-                ? { about: { '@id': personId(input.about.slug) } }
-                : {}),
+              ...(pictured ? { about: { '@id': personId(pictured) } } : {}),
             },
           ],
         }
@@ -155,7 +162,17 @@ export function articleSchema(input: {
       : {}),
     datePublished: input.datePublished,
     dateModified: input.dateModified ?? input.datePublished,
-    author: { '@type': 'Organization', name: site.name, url: site.url },
+    author: input.author
+      ? {
+          '@type': 'Person',
+          '@id': personId(input.author.slug),
+          name: input.author.name,
+          jobTitle: input.author.jobTitle,
+          url: absoluteUrl(input.author.url),
+          ...(input.author.image ? { image: absoluteUrl(input.author.image) } : {}),
+          worksFor: { '@type': 'Organization', name: site.name, url: site.url },
+        }
+      : { '@type': 'Organization', name: site.name, url: site.url },
     publisher: {
       '@type': 'Organization',
       name: site.name,
@@ -199,7 +216,63 @@ export function personSchema(input: {
     jobTitle: p.role,
     description: p.bio[0],
     ...(p.photo ? { image: absoluteUrl(p.photo) } : {}),
+    ...(PERSON_PROFILES[p.slug]
+      ? {
+          url: absoluteUrl(`/en/${PERSON_PROFILES[p.slug].path}/`),
+          sameAs: [...PERSON_PROFILES[p.slug].sameAs],
+        }
+      : {}),
     worksFor: { '@type': 'Organization', name: site.name, url: site.url },
     mainEntityOfPage: { '@type': 'WebPage', '@id': absoluteUrl(input.path) },
   }));
+}
+
+/**
+ * ProfilePage for one person: the page a search for their name should land
+ * on. Carries every photograph of them on the site as an ImageObject that is
+ * `about` the person, their confirmed external profiles as `sameAs`, and both
+ * organisations they work for.
+ */
+export function profilePageSchema(input: {
+  slug: string;
+  name: string;
+  jobTitle: string;
+  description: string;
+  path: string;
+  images: { src: string; caption: string }[];
+  alumniOf?: string;
+  alsoWorksFor?: { name: string; url: string };
+}) {
+  const profile = PERSON_PROFILES[input.slug];
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    '@id': absoluteUrl(input.path),
+    url: absoluteUrl(input.path),
+    mainEntity: {
+      '@type': 'Person',
+      '@id': personId(input.slug),
+      name: input.name,
+      jobTitle: input.jobTitle,
+      description: input.description,
+      url: absoluteUrl(input.path),
+      image: input.images.map((img) => ({
+        '@type': 'ImageObject',
+        contentUrl: absoluteUrl(img.src),
+        url: absoluteUrl(img.src),
+        caption: img.caption,
+        about: { '@id': personId(input.slug) },
+      })),
+      worksFor: [
+        { '@type': 'Organization', name: site.name, url: site.url },
+        ...(input.alsoWorksFor
+          ? [{ '@type': 'Organization', name: input.alsoWorksFor.name, url: input.alsoWorksFor.url }]
+          : []),
+      ],
+      ...(input.alumniOf
+        ? { alumniOf: { '@type': 'CollegeOrUniversity', name: input.alumniOf } }
+        : {}),
+      ...(profile ? { sameAs: [...profile.sameAs] } : {}),
+    },
+  };
 }

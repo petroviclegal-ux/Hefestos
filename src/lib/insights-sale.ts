@@ -15,7 +15,7 @@ import type { Article } from './insights';
 export const saleEn: Article[] = [
   {
     slug: 'selling-a-doo-share-transfer-procedure',
-    date: '2026-11-25',
+    date: '2026-11-17',
     title: 'Selling a Serbian d.o.o.: The Share Transfer Procedure',
     description:
       'How a Serbian d.o.o. is sold: the founding act, the 30-day pre-emption right, a contract with certified signatures, registration with the APR and tax.',
@@ -27,7 +27,12 @@ export const saleEn: Article[] = [
       'pre-emption right',
       'share purchase agreement Serbia',
     ],
-    cover: { src: '/images/insights/sale-agreement.jpg', alt: '' },
+    cover: {
+      src: '/images/team/stefan-petrovic-legal-pro-forum-2025.jpg',
+      alt: 'Stefan Petrović, lawyer, speaking at Legal Pro Forum 2025 on Zlatibor',
+      caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital, at Legal Pro Forum 2025 on Zlatibor.',
+      person: 'stefan-petrovic',
+    },
     body: [
       { kind: 'p', text: 'Legally, selling a Serbian limited liability company (d.o.o.) means transferring a share in it. The company stays the same legal person, with the same registration number, bank accounts, contracts, employees and liabilities; what changes is its member. The procedure is set by the Companies Act (Zakon o privrednim društvima, ZPD) and is shorter than owners expect. What takes longer is everything before it: negotiating price and terms, and the due diligence a buyer runs before signing.' },
       { kind: 'p', text: 'This article follows the legal sequence. How a buyer and a price are found is covered on the page on [selling a company in Serbia](prodaja-firme).' },
@@ -89,7 +94,12 @@ export const saleEn: Article[] = [
       'ten-year exemption capital gains Serbia',
       'Serbian personal income tax',
     ],
-    cover: { src: '/images/insights/cost-of-sale.jpg', alt: '' },
+    cover: {
+      src: '/images/team/stefan-petrovic-panel-legal-pro-forum.jpg',
+      alt: 'Stefan Petrović, lawyer, on a Legal Pro Forum 2025 panel',
+      caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital, on a Legal Pro Forum 2025 panel.',
+      person: 'stefan-petrovic',
+    },
     body: [
       { kind: 'p', text: 'When an owner sells a share in a d.o.o. or shares in an a.d., the tax turns on three things: whether the seller is an individual or a company, how long the share has been held, and whether the shares or the company’s assets are being sold. The rules sit in the Personal Income Tax Act (Zakon o porezu na dohodak građana, ZPDG) and the Corporate Income Tax Act.' },
       { kind: 'h2', text: 'Individual seller: 15% on the capital gain' },
@@ -140,7 +150,7 @@ export const saleEn: Article[] = [
 export const saleSr: Article[] = [
   {
     slug: 'selling-a-doo-share-transfer-procedure',
-    date: '2026-11-25',
+    date: '2026-11-17',
     title: 'Prodaja DOO firme: procedura prenosa udela korak po korak',
     description:
       'Kako se prodaje doo firma: osnivački akt, pravo preče kupovine od 30 dana, ugovor sa overenim potpisima, registracija u APR i porez. Sa tabelom koraka.',
@@ -152,7 +162,12 @@ export const saleSr: Article[] = [
       'kako prodati firmu doo',
       'ugovor o prenosu udela',
     ],
-    cover: { src: '/images/insights/sale-agreement.jpg', alt: '' },
+    cover: {
+      src: '/images/team/stefan-petrovic-legal-pro-forum-2025.jpg',
+      alt: 'Stefan Petrović, advokat, govori na Legal Pro Forumu 2025 na Zlatiboru',
+      caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u, na Legal Pro Forumu 2025 na Zlatiboru.',
+      person: 'stefan-petrovic',
+    },
     body: [
       { kind: 'p', text: 'U pravnom smislu prodaja doo firme je prenos udela. Firma ostaje isto pravno lice, sa istim matičnim brojem, računima, ugovorima, zaposlenima i obavezama, a menja se njen član. Postupak uređuje Zakon o privrednim društvima i kraći je nego što vlasnici očekuju. Duže traje ono što mu prethodi: pregovori o ceni i uslovima i dubinska analiza koju kupac sprovodi pre potpisa.' },
       { kind: 'p', text: 'Ovaj tekst prati pravni tok. Kako se dolazi do kupca i do cene, opisuje stranica [prodaja firme u Srbiji](prodaja-firme).' },
@@ -219,7 +234,12 @@ export const saleSr: Article[] = [
       'kapitalni dobitak udeo',
       'porez pri prodaji firme',
     ],
-    cover: { src: '/images/insights/cost-of-sale.jpg', alt: '' },
+    cover: {
+      src: '/images/team/stefan-petrovic-panel-legal-pro-forum.jpg',
+      alt: 'Stefan Petrović, advokat, na panelu Legal Pro Foruma 2025',
+      caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u, na panelu Legal Pro Foruma 2025.',
+      person: 'stefan-petrovic',
+    },
     body: [
       { kind: 'p', text: 'Kada vlasnik prodaje udeo u doo ili akcije, porez zavisi od tri stvari: da li prodaje kao fizičko ili pravno lice, koliko dugo je udeo imao, i da li se prodaje udeo ili imovina firme. Pravila su u Zakonu o porezu na dohodak građana i Zakonu o porezu na dobit pravnih lica.' },
       { kind: 'h2', text: 'Prodavac fizičko lice: 15% na kapitalni dobitak' },

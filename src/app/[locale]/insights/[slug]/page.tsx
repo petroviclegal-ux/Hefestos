@@ -11,7 +11,16 @@ import { articleSchema, faqSchema } from '@/lib/structured-data';
 import { getArticle, relatedArticles, allArticleSlugs } from '@/lib/insights';
 import { ArticleBody, RichText, plainText } from '@/components/ArticleBlocks';
 import { getMessages, href } from '@/lib/i18n';
-import { LOCALES, NAV_PATHS, DEFAULT_LOCALE, isLocale, type Locale } from '@/lib/site';
+import { getContent } from '@/lib/content';
+import {
+  LOCALES,
+  NAV_PATHS,
+  DEFAULT_LOCALE,
+  DEFAULT_AUTHOR,
+  PERSON_PROFILES,
+  isLocale,
+  type Locale,
+} from '@/lib/site';
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) => allArticleSlugs().map((slug) => ({ locale, slug })));
@@ -55,6 +64,24 @@ export default function ArticlePage({ params }: { params: { locale: string; slug
    */
   const bodyFigure = a.cover?.caption ? a.cover : undefined;
 
+  // Signed by DEFAULT_AUTHOR unless the article opts out or is an interview.
+  const authorSlug = !a.about && a.byline !== false ? DEFAULT_AUTHOR : undefined;
+  const authorPerson = authorSlug
+    ? getContent(locale).management.people.find((p) => p.slug === authorSlug)
+    : undefined;
+  const authorProfile = authorSlug ? PERSON_PROFILES[authorSlug] : undefined;
+  const author =
+    authorPerson && authorProfile
+      ? {
+          slug: authorPerson.slug,
+          name: authorPerson.name,
+          jobTitle: authorPerson.role,
+          url: href(locale, authorProfile.path),
+          image: authorPerson.photo,
+          roleText: authorProfile.role[locale],
+        }
+      : undefined;
+
   return (
     <>
       <PageHero image="/images/insight-advisor.jpg" alt="" eyebrow={t.nav.insights} title={a.title} />
@@ -76,12 +103,34 @@ export default function ArticlePage({ params }: { params: { locale: string; slug
               dateTime={a.updated ?? a.date}
             >
               {a.updated ? `${t.common.updated} ` : null}
-              {new Date(a.updated ?? a.date).toLocaleDateString(isSr ? 'sr-RS' : 'en-GB', {
+              {new Date(a.updated ?? a.date).toLocaleDateString(isSr ? 'sr-Latn-RS' : 'en-GB', {
                 year: 'numeric',
                 month: 'long',
                 day: 'numeric',
               })}
             </time>
+            {author ? (
+              <div className="mt-4 flex items-center gap-3">
+                {author.image ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={author.image}
+                    alt=""
+                    width={40}
+                    height={40}
+                    className="h-10 w-10 rounded-full object-cover object-top"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                ) : null}
+                <p className="text-sm text-ink/70">
+                  <Link href={author.url} rel="author" className="font-medium text-ink hover:text-maroon">
+                    {author.name}
+                  </Link>
+                  , {author.roleText}
+                </p>
+              </div>
+            ) : null}
             {bodyFigure ? (
               <figure className="mt-6">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -158,6 +207,16 @@ export default function ArticlePage({ params }: { params: { locale: string; slug
           image: a.cover?.src,
           imageCaption: a.cover?.caption,
           about: a.about,
+          imagePerson: a.cover?.person,
+          author: author
+            ? {
+                slug: author.slug,
+                name: author.name,
+                jobTitle: author.jobTitle,
+                url: author.url,
+                image: author.image,
+              }
+            : undefined,
         })}
       />
       {a.faq && a.faq.length > 0 ? (
