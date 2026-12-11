@@ -170,6 +170,9 @@ export function articleSchema(input: {
           jobTitle: input.author.jobTitle,
           url: absoluteUrl(input.author.url),
           ...(input.author.image ? { image: absoluteUrl(input.author.image) } : {}),
+          ...(PERSON_PROFILES[input.author.slug]?.sameAs.length
+            ? { sameAs: [...PERSON_PROFILES[input.author.slug].sameAs] }
+            : {}),
           worksFor: { '@type': 'Organization', name: site.name, url: site.url },
         }
       : { '@type': 'Organization', name: site.name, url: site.url },
