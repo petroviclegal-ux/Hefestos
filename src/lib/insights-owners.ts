@@ -31,8 +31,8 @@ export const ownersEn: Article[] = [
       'minority investor rights Serbia',
     ],
     cover: {
-      src: '/images/team/stefan-petrovic-advokat-privredno-pravo.jpg',
-      alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital',
+      src: '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg',
+      alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital, at a desk with a laptop',
       caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
       person: 'stefan-petrovic',
     },
@@ -104,8 +104,8 @@ export const ownersEn: Article[] = [
       'shareholder liability d.o.o.',
     ],
     cover: {
-      src: '/images/team/stefan-petrovic-advokat-beograd.jpg',
-      alt: 'Stefan Petrović, lawyer, at a desk with the Serbian flag',
+      src: '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg',
+      alt: 'Stefan Petrović, lawyer and partner, standing beside the Serbian flag',
       caption: 'Stefan Petrović, lawyer and partner.',
       person: 'stefan-petrovic',
     },
@@ -179,8 +179,8 @@ export const ownersSr: Article[] = [
       'razvodnjavanje udela',
     ],
     cover: {
-      src: '/images/team/stefan-petrovic-advokat-privredno-pravo.jpg',
-      alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u',
+      src: '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg',
+      alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u, za stolom sa laptopom',
       caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
       person: 'stefan-petrovic',
     },
@@ -253,8 +253,8 @@ export const ownersSr: Article[] = [
       'firma ne može da plaća',
     ],
     cover: {
-      src: '/images/team/stefan-petrovic-advokat-beograd.jpg',
-      alt: 'Stefan Petrović, advokat, za stolom sa zastavom Srbije',
+      src: '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg',
+      alt: 'Stefan Petrović, advokat i partner, pored zastave Srbije',
       caption: 'Stefan Petrović, advokat i partner.',
       person: 'stefan-petrovic',
     },

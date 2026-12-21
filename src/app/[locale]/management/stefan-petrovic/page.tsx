@@ -44,6 +44,8 @@ const PHOTOS = {
   proForum: '/images/team/stefan-petrovic-legal-pro-forum-2025.jpg',
   panel: '/images/team/stefan-petrovic-panel-legal-pro-forum.jpg',
   standing: '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg',
+  armsCrossed: '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg',
+  laptop: '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg',
 };
 
 type Copy = {
@@ -80,6 +82,16 @@ const COPY: Record<Locale, Copy> = {
         src: PHOTOS.standing,
         alt: 'Stefan Petrović, advokat i partner, ispred zbirke starih akcija',
         caption: 'Stefan Petrović ispred zbirke starih srpskih akcija.',
+      },
+      {
+        src: PHOTOS.armsCrossed,
+        alt: 'Stefan Petrović, advokat i partner, pored zastave Srbije',
+        caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
+      },
+      {
+        src: PHOTOS.laptop,
+        alt: 'Stefan Petrović, advokat i partner, za stolom sa laptopom',
+        caption: 'Stefan Petrović, advokat i partner.',
       },
       {
         src: PHOTOS.mindClub,
@@ -126,6 +138,16 @@ const COPY: Record<Locale, Copy> = {
         src: PHOTOS.standing,
         alt: 'Stefan Petrović, lawyer and partner, in front of a collection of historic share certificates',
         caption: 'Stefan Petrović in front of the collection of historic Serbian share certificates.',
+      },
+      {
+        src: PHOTOS.armsCrossed,
+        alt: 'Stefan Petrović, lawyer and partner, standing beside the Serbian flag',
+        caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
+      },
+      {
+        src: PHOTOS.laptop,
+        alt: 'Stefan Petrović, lawyer and partner, at a desk with a laptop',
+        caption: 'Stefan Petrović, lawyer and partner.',
       },
       {
         src: PHOTOS.mindClub,
