@@ -3,6 +3,7 @@ import { saleEn, saleSr } from './insights-sale';
 import { teamEn, teamSr } from './insights-team';
 import { gulfEn, gulfSr } from './insights-gulf';
 import { sanctionsEn, sanctionsSr } from './insights-sanctions';
+import { ownersEn, ownersSr } from './insights-owners';
 
 /**
  * Bilingual "Insights" articles — the site's SEO content engine. Each article
@@ -2803,8 +2804,8 @@ const sr: Article[] = [
 ];
 
 const byLocale: Record<Locale, Article[]> = {
-  en: [...en, ...saleEn, ...teamEn, ...gulfEn, ...sanctionsEn],
-  sr: [...sr, ...saleSr, ...teamSr, ...gulfSr, ...sanctionsSr],
+  en: [...en, ...saleEn, ...teamEn, ...gulfEn, ...sanctionsEn, ...ownersEn],
+  sr: [...sr, ...saleSr, ...teamSr, ...gulfSr, ...sanctionsSr, ...ownersSr],
 };
 
 /** Slug of the person who signs an article, or undefined for unsigned ones. */

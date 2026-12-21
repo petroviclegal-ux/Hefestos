@@ -1,0 +1,312 @@
+import type { Article } from './insights';
+
+/**
+ * Stefan Petrović on two questions owners ask once outside money or unpaid
+ * bills enter the picture: a capital increase in a d.o.o., and what directors
+ * and members answer for when the company cannot pay.
+ *
+ * ACCURACY: provisions read on paragraf.rs on 21.12.2026: ZPD (Sl. glasnik
+ * 36/2011 ... 19/2025) čl. 18, 50, 51, 59, 63, 64, 77, 146, 151, 211, 277,
+ * 300; Zakon o stečaju čl. 11, 55, 120, 121, 122, 123, 125. Krivični zakonik
+ * čl. 232 and 233 were read by a research pass, not re-read here.
+ * Inferences flagged to counsel: the 30-day pre-emption period for a d.o.o.
+ * (by analogy, čl. 146(5) with 277); effect on registration (čl. 300 by
+ * analogy); the bankruptcy trustee bringing the company's čl. 64 claim.
+ * Worked examples use invented figures and say so.
+ */
+
+export const ownersEn: Article[] = [
+  {
+    slug: 'capital-increase-in-a-serbian-doo',
+    date: '2026-12-21',
+    author: 'stefan-petrovic',
+    title: 'Capital Increase in a Serbian d.o.o.: Procedure and Dilution',
+    description:
+      'Bringing an investor into a Serbian d.o.o.: the two-thirds vote, pre-emption rights, in-kind contributions, APR registration and what stake the money buys.',
+    keywords: [
+      'capital increase Serbia',
+      'investing in a Serbian company',
+      'd.o.o. share capital increase',
+      'dilution',
+      'minority investor rights Serbia',
+    ],
+    cover: {
+      src: '/images/team/stefan-petrovic-advokat-privredno-pravo.jpg',
+      alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital',
+      caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
+      person: 'stefan-petrovic',
+    },
+    body: [
+      { kind: 'p', text: 'Most investors enter a Serbian company through a capital increase: the money is paid to the company, which issues a new share in return. The procedure is short and the Companies Act covers it in a handful of articles. The harder part is what the Act leaves to the parties: the percentage the investor receives, what the existing owners give up in decision-making, and what happens to an owner who does not take part.' },
+      { kind: 'h2', text: 'Five routes, one decision' },
+      { kind: 'p', text: 'Article 146 of the Companies Act lists five ways to increase the share capital of a d.o.o.: new contributions from existing members or a member joining the company, conversion of reserves or profit, conversion of claims against the company, a status change, and conversion of additional payments. An investor coming in is the first case. Conversion of claims is the second most common: an owner or creditor who lent the company money turns the loan into a share, so the company gains capital without new cash and the debt leaves the balance sheet.' },
+      { kind: 'p', text: 'The shareholders’ meeting decides. Article 211 requires two-thirds of the total votes of all members, so members who stay away from the meeting count against the proposal. The founding act may set a different majority, but not below a simple majority of total votes. The practical consequence: under the statutory rule, a member holding more than a third of the votes can block an investor alone, and an owner with 60% cannot push one through alone. The first question before talking to an investor is therefore what the founding act says.' },
+      { kind: 'h2', text: 'Pre-emption' },
+      { kind: 'p', text: 'Existing members have a pre-emptive right to subscribe for new shares in proportion to their holdings, unless the founding act provides otherwise (Art. 146(4)). The rule protects a minority member from being diluted without a chance to invest. Where the investor is to come in alone, the other members waive the right in writing, or it is limited as the founding act allows. For joint-stock companies the Act sets a period of at least 30 days to exercise the right (Art. 277), and the joint-stock rules on capital increases apply to a d.o.o. by analogy (Art. 146(5)). Unless the members waive in advance, it is safer to plan for that period.' },
+      { kind: 'h2', text: 'What stake the money buys' },
+      { kind: 'p', text: 'The Act starts from the position that a member acquires a share in proportion to the value of its contribution in the total share capital, unless the founding act at incorporation or a unanimous decision of the meeting provides otherwise (Art. 151). For an investor that rule rarely matches the deal. A company with registered capital of 100,000 dinars and a value of €2 million cannot give an investor paying €500,000 a share proportionate to the payment into capital, because the investor would end up with almost all of it. The agreed percentage has to be written into the decision and the documents, and where it departs from the ratio of contributions a unanimous decision is required. How the payment is split between share capital and the rest of equity is settled with the accountant and the lawyer before signing.' },
+      { kind: 'p', text: 'The arithmetic is simple. Value before the investment plus the payment gives value after the investment, and the investor’s stake is the payment divided by the value after. An example with invented figures: the company is worth €2,000,000 and the investor pays in €500,000. Post-money value is €2,500,000, the investor holds 20% and the existing owners 80% together. Two members who held 60% and 40% now hold 48% and 32%. The value of their shares stays at €1,200,000 and €800,000, because the money stayed in the company.' },
+      {
+        kind: 'bars',
+        title: 'Investor’s stake for €500,000, by company value before the investment (%)',
+        unit: '%',
+        items: [
+          { label: '€1.0 million', value: 33.3 },
+          { label: '€1.5 million', value: 25 },
+          { label: '€2.0 million', value: 20 },
+          { label: '€3.0 million', value: 14.3 },
+        ],
+        note: 'Invented figures. Stake = payment / (value before the investment + payment).',
+      },
+      { kind: 'p', text: 'The difference between a value of one million and three million is the difference between a third of the company and a seventh. That is why pre-money value takes longer to negotiate than anything else, and the preparation is the same as for a sale: clean numbers, [normalised EBITDA](insights/normalised-ebitda-adjustments-buyers-accept) and a valuation that survives scrutiny, as set out in [how to value a business](insights/how-to-value-a-business).' },
+      { kind: 'h2', text: 'In-kind contributions' },
+      { kind: 'p', text: 'An investor sometimes contributes equipment, property or a right instead of cash. In a d.o.o. its value is set either by the sole member or by agreement of all members, or by an appraisal from an authorised court expert, an auditor or another licensed expert (Arts 50 and 51). The appraisal may not be more than a year old at the time of contribution and is registered. An agreed value is quicker but carries a risk: if the company later cannot pay its debts in the ordinary course, a creditor may ask the court to establish the real value, and a member who overvalued the contribution pays the difference to the company (Art. 59). That request can be made for five years from the contribution.' },
+      { kind: 'h2', text: 'Registration' },
+      { kind: 'p', text: 'The increase is registered with the Business Registers Agency. For joint-stock companies the Act states expressly that capital is deemed increased on the date of registration (Art. 300), and those rules apply to a d.o.o. by analogy. An investor therefore usually pays into the company’s account conditional on registration, or through escrow, and the agreement says what happens if registration does not go through by an agreed date.' },
+      { kind: 'h2', text: 'What the investor asks for in the agreement' },
+      { kind: 'p', text: 'The investment agreement and the shareholders’ agreement cover what the Act leaves open. A minority investor usually asks for:' },
+      { kind: 'ul', items: [
+        'A veto over decisions that change what it invested in: borrowing above a set amount, sale of key assets, a change of business, a further capital increase at a lower value.',
+        'Regular reporting: monthly or quarterly financial statements and the budget.',
+        'The right to sell alongside the majority owner when the majority sells (tag-along) and, on the other side, an obligation to join a sale when the majority finds a buyer for the whole company (drag-along).',
+        'A board seat, or the right to appoint the finance director.',
+        'An exit route: a date after which it may require a sale of the company or a buy-back of its share.',
+      ] },
+      { kind: 'p', text: 'Rules meant to bind the company go into the founding act, because a shareholders’ agreement binds only those who signed it. Where votes follow shareholdings, the two-thirds majority in Article 211 gives an investor with more than a third of the votes a veto over capital changes, status changes and profit distribution without any special clause. An owner who sells 25% and keeps 75% keeps control of those decisions; an owner who sells 35% loses it.' },
+      { kind: 'h2', text: 'Further reading' },
+      { kind: 'links', items: [
+        { label: 'Growth capital: equity or debt', to: 'insights/growth-capital-equity-vs-debt' },
+        { label: 'Fund or strategic buyer: what differs', to: 'insights/fund-or-strategic-buyer-what-differs' },
+        { label: 'How to value a business', to: 'insights/how-to-value-a-business' },
+        { label: 'Selling a Serbian d.o.o.: the share transfer procedure', to: 'insights/selling-a-doo-share-transfer-procedure' },
+      ] },
+      { kind: 'p', text: 'This article describes the statutory rules and is not legal or tax advice on a particular transaction.' },
+    ],
+    faq: [
+      { question: 'What majority does a capital increase in a d.o.o. need?', answer: 'Two-thirds of the total votes of all members (Art. 211 of the Companies Act), unless the founding act sets a different majority, which may not be lower than a simple majority of total votes.' },
+      { question: 'Do existing members have to take part in a capital increase?', answer: 'No. They have a pre-emptive right in proportion to their shares unless the founding act provides otherwise. A member who does not use it keeps its share, but at a lower percentage.' },
+      { question: 'How is the investor’s stake calculated?', answer: 'The payment divided by the company’s value after the investment, which is the value before the investment plus the payment. €500,000 into a company worth €2 million buys 20%.' },
+      { question: 'Can an owner’s loan be converted into capital?', answer: 'Yes, by converting a claim against the company into share capital (Art. 146(1)(3) of the Companies Act).' },
+    ],
+  },
+  {
+    slug: 'director-and-owner-liability-near-insolvency',
+    date: '2026-12-21',
+    author: 'stefan-petrovic',
+    title: 'Director and Owner Liability When a Serbian Company Cannot Pay',
+    description:
+      'When a Serbian company stops paying: the director’s duty of care, veil piercing, clawback of payments in bankruptcy (6 and 12 months, 5 years) and criminal offences.',
+    keywords: [
+      'director liability Serbia',
+      'insolvency Serbia',
+      'piercing the corporate veil Serbia',
+      'avoidance actions bankruptcy Serbia',
+      'shareholder liability d.o.o.',
+    ],
+    cover: {
+      src: '/images/team/stefan-petrovic-advokat-beograd.jpg',
+      alt: 'Stefan Petrović, lawyer, at a desk with the Serbian flag',
+      caption: 'Stefan Petrović, lawyer and partner.',
+      person: 'stefan-petrovic',
+    },
+    body: [
+      { kind: 'p', text: 'The owner and director of a d.o.o. are not, as a rule, liable for its debts. The rule still applies once the company stops paying, but the months before bankruptcy are when it is easiest to lose. Decisions that look sensible at the time, such as repaying the owner’s loan or paying the supplier the business depends on, are later reviewed by the bankruptcy trustee, under a law that lets the trustee look back up to five years. These are the rules that decide the outcome.' },
+      { kind: 'h2', text: 'When a company becomes unable to pay' },
+      { kind: 'p', text: 'The Bankruptcy Act recognises four grounds for bankruptcy (Art. 11). The most common is lasting inability to pay: the company cannot meet a money obligation within 45 days of its due date, or stops all payments for 30 days without interruption. Threatened inability to pay exists where the company shows it is likely it cannot meet existing obligations when they fall due, and over-indebtedness where assets are lower than liabilities. The thresholds are low. One invoice unpaid for 45 days formally meets the first test. That does not make bankruptcy inevitable, but from that point on any payment may later be examined.' },
+      { kind: 'p', text: 'Where a ground exists, the debtor itself files the petition (Art. 55). In a d.o.o. the decision to file is taken by the shareholders’ meeting by two-thirds of the total votes (Art. 211 of the Companies Act). What the first weeks of an account freeze look like, and the options before bankruptcy, are covered in [company account frozen](insights/company-account-frozen-what-happens-next).' },
+      { kind: 'h2', text: 'The director: duty of care' },
+      { kind: 'p', text: 'A director must act conscientiously, with the care of a prudent businessperson and in the reasonable belief that the action is in the best interest of the company (Art. 63 of the Companies Act). The standard is a reasonably careful person with the knowledge and experience that can be expected of a director, and a director may rely on experts it reasonably believes to be competent. A director who proves it acted this way is not liable for resulting damage to the company.' },
+      { kind: 'p', text: 'The duty runs to the company, and the claim for its breach is brought by the company (Art. 64), within six months of learning of the breach and no later than five years after it (Art. 77). Serbian law has no separate duty of directors towards creditors in the period before bankruptcy, of the kind some European systems impose. In practice that changes less than it seems, because once bankruptcy opens the company is run by the trustee, who can bring the company’s claim. A director defends itself with what was written down at the time: board minutes, the cash flow projections it relied on, advisers’ opinions. A decision taken on those documents and reasoned in the minutes holds up years later. The same decision without paper rarely does.' },
+      { kind: 'h2', text: 'The owner: piercing the corporate veil' },
+      { kind: 'p', text: 'A member of a d.o.o. who abuses limited liability answers for the company’s obligations with its own assets (Art. 18 of the Companies Act). The Act lists cases in which abuse is presumed, among them using company assets as one’s own, using the company to harm its creditors, and reducing company assets for one’s own or a third party’s benefit while knowing, or having to know, that the company will not be able to meet its obligations. The last case is the one that opens in the months before bankruptcy: a payment to the owner, a vehicle or property moved to a related company, a write-off of a claim against a member. A creditor sues within six months of learning of the abuse and no later than five years after it.' },
+      { kind: 'h2', text: 'Payments the trustee claws back' },
+      { kind: 'p', text: 'Avoidance actions (Arts 119 to 130 of the Bankruptcy Act) allow the trustee and creditors to set aside payments and transactions from before bankruptcy, and the counterparty returns what it received. The periods run back from the filing of the bankruptcy petition.' },
+      {
+        kind: 'table',
+        caption: 'Look-back periods for avoidance actions',
+        head: ['Look-back', 'What can be challenged', 'Condition'],
+        rows: [
+          ['6 months', 'Ordinary settlement: paying a debt when due, giving security (Art. 120)', 'The company was unable to pay and the creditor knew or should have known'],
+          ['6 months', 'Transactions that directly harm creditors (Art. 122)', 'The company was unable to pay and the counterparty knew'],
+          ['12 months', 'Extraordinary settlement: early payment, or a manner or security the creditor had no right to (Art. 121)', 'No inability-to-pay condition'],
+          ['5 years', 'Transactions intended to harm creditors (Art. 123)', 'The counterparty knew of the intent; presumed for transactions for no or negligible consideration'],
+        ],
+        note: 'Periods run from the filing of the bankruptcy petition. Acts after the filing can also be challenged under the conditions in Articles 120 and 122.',
+      },
+      { kind: 'p', text: 'Two provisions hit owners and directors directly. Related parties include the director, members of the management and supervisory bodies, a member with a significant holding, and their relatives and spouses (Art. 125), and a related party is deemed to have known of the inability to pay (Art. 120). The knowledge test that protects an ordinary supplier does not help an owner. Second, if in the last year before bankruptcy opened the company repaid a loan to a related party, the repayment is deemed an act intended to harm creditors (Art. 123). An owner who lent the company money and paid it back to itself a few months before bankruptcy will usually return it to the estate. For other creditors, knowledge is presumed where the debtor’s account was continuously frozen for at least 30 days (Art. 120).' },
+      { kind: 'h2', text: 'Criminal offences' },
+      { kind: 'p', text: 'The Criminal Code has specific offences for this period. Causing bankruptcy (Art. 232) is committed by a responsible person who causes bankruptcy, and loss to another, through squandering assets, selling below value, excessive borrowing, reckless contracting or failing to collect receivables; the penalty is six months to five years. Damaging creditors (Art. 233) is committed by a person who, knowing the company cannot pay, pays or otherwise favours one creditor and thereby seriously harms another; the penalty is three months to three years, and up to eight years in the aggravated forms.' },
+      { kind: 'h2', text: 'What to do when the numbers turn' },
+      { kind: 'ul', items: [
+        'A weekly cash flow projection for the next 13 weeks, updated regularly, as the basis for every payment decision.',
+        'Minutes for every significant decision: what was decided, on which numbers and on whose advice.',
+        'No repayment of owner loans, no profit distributions and no related-party transactions while the liquidity problem lasts.',
+        'Creditors paid in order of maturity, with no preference for those with personal ties.',
+        'Advisers brought in early, while the company still pays and the options are widest, as set out in [restructuring or selling under pressure](insights/restructuring-or-selling-a-company-under-pressure).',
+      ] },
+      { kind: 'h2', text: 'Further reading' },
+      { kind: 'links', items: [
+        { label: 'Company account frozen: what happens next', to: 'insights/company-account-frozen-what-happens-next' },
+        { label: 'Restructuring or selling a company under pressure', to: 'insights/restructuring-or-selling-a-company-under-pressure' },
+        { label: 'Collecting debt from a distressed company', to: 'insights/collecting-debt-from-a-distressed-company' },
+        { label: 'Buying out of bankruptcy: what you get', to: 'insights/buying-out-of-bankruptcy-what-you-get' },
+      ] },
+      { kind: 'p', text: 'This article describes the statutory rules and is not legal advice on a particular situation.' },
+    ],
+    faq: [
+      { question: 'Is the director of a d.o.o. liable for the company’s debts?', answer: 'Not directly. The director is liable to the company for damage caused by breaching the duty of care (Arts 63 and 64 of the Companies Act), and criminally for causing bankruptcy or damaging creditors (Arts 232 and 233 of the Criminal Code).' },
+      { question: 'When is the owner of a d.o.o. liable for the company’s debts?', answer: 'When it abuses limited liability, for example by using company assets as its own or reducing them for its own benefit while knowing the company will not be able to pay (Art. 18 of the Companies Act). A creditor must sue within six months of learning of the abuse and no later than five years after it.' },
+      { question: 'Can the trustee recover money the owner took out of the company?', answer: 'Yes, through an avoidance action. Repaying a loan to the owner in the last year before bankruptcy opened is deemed an act intended to harm creditors, and such acts can be challenged back to five years.' },
+      { question: 'When is a company unable to pay under Serbian law?', answer: 'When it cannot meet a money obligation within 45 days of its due date, or stops all payments for 30 days without interruption (Art. 11 of the Bankruptcy Act).' },
+    ],
+  },
+];
+
+export const ownersSr: Article[] = [
+  {
+    slug: 'capital-increase-in-a-serbian-doo',
+    date: '2026-12-21',
+    author: 'stefan-petrovic',
+    title: 'Dokapitalizacija DOO: postupak, odluka i udeo investitora',
+    description:
+      'Dokapitalizacija doo: odluka skupštine dvotrećinskom većinom, pravo prečeg upisa, nenovčani ulog, registracija u APR i koliki udeo investitor dobija za uplatu.',
+    keywords: [
+      'dokapitalizacija doo',
+      'dokapitalizacija firme',
+      'povećanje osnovnog kapitala doo',
+      'investitor u firmu',
+      'ulazak investitora u firmu',
+      'razvodnjavanje udela',
+    ],
+    cover: {
+      src: '/images/team/stefan-petrovic-advokat-privredno-pravo.jpg',
+      alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u',
+      caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
+      person: 'stefan-petrovic',
+    },
+    body: [
+      { kind: 'p', text: 'Investitor u srpsku firmu najčešće ulazi kroz dokapitalizaciju: novac se uplaćuje firmi, koja za njega daje novi udeo. Postupak je kratak i Zakon o privrednim društvima ga uređuje u nekoliko članova. Teži deo je ono što zakon ostavlja stranama: koliki procenat investitor dobija, šta postojeći vlasnici gube u odlučivanju i šta se dešava sa vlasnikom koji ne učestvuje.' },
+      { kind: 'h2', text: 'Pet načina, jedna odluka' },
+      { kind: 'p', text: 'Član 146 Zakona o privrednim društvima predviđa pet načina povećanja osnovnog kapitala d.o.o.: novim ulozima postojećih članova ili člana koji pristupa društvu, pretvaranjem rezervi ili dobiti u osnovni kapital, konverzijom potraživanja prema društvu, statusnom promenom i konverzijom dodatnih uplata. Ulazak investitora je prvi slučaj. Konverzija potraživanja je drugi po učestalosti: vlasnik ili poverilac koji je firmi pozajmio novac pretvara zajam u udeo, pa firma dobija kapital bez nove uplate, a dug izlazi iz bilansa.' },
+      { kind: 'p', text: 'O povećanju odlučuje skupština. Član 211 traži dve trećine od ukupnog broja glasova svih članova, pa se član koji ne dođe na sednicu računa kao glas protiv. Osnivački akt može propisati drugačiju većinu, ali ne manju od obične većine ukupnog broja glasova. Posledica je praktična: po zakonskom pravilu član sa više od trećine glasova može sam da blokira ulazak investitora, a vlasnik sa 60% ne može sam da ga sprovede. Prvo pitanje pre razgovora sa investitorom zato je šta piše u osnivačkom aktu.' },
+      { kind: 'h2', text: 'Pravo prečeg upisa' },
+      { kind: 'p', text: 'Postojeći članovi imaju pravo prečeg upisa novih udela srazmerno svojim udelima, osim ako osnivački akt određuje drugačije (član 146 stav 4). Pravilo štiti manjinskog člana od razvodnjavanja bez prilike da i sam uloži. Kada investitor treba da uđe sam, ostali članovi se tog prava odriču pisanom izjavom, ili se ono ograničava onako kako osnivački akt dozvoljava. Za akcionarska društva zakon propisuje rok od najmanje 30 dana za korišćenje ovog prava (član 277), a pravila o povećanju kapitala akcionarskog društva primenjuju se na d.o.o. shodno (član 146 stav 5). Ako se članovi unapred ne odreknu, sigurnije je računati sa tim rokom.' },
+      { kind: 'h2', text: 'Koliki udeo investitor dobija' },
+      { kind: 'p', text: 'Zakon polazi od toga da član stiče udeo srazmerno vrednosti svog uloga u ukupnom osnovnom kapitalu, osim ako je osnivačkim aktom pri osnivanju ili jednoglasnom odlukom skupštine određeno drugačije (član 151). Kod investitora to pravilo retko odgovara dogovoru. Firma sa osnovnim kapitalom od 100.000 dinara koja vredi dva miliona evra ne može investitoru koji uplaćuje 500.000 evra dati udeo srazmeran uplati u osnovni kapital, jer bi on dobio skoro ceo kapital. Dogovoreni procenat zato mora da bude upisan u odluku i dokumentaciju, a kada odstupa od odnosa uloga, potrebna je jednoglasna odluka. Kako se uplata raspoređuje između osnovnog kapitala i ostalog kapitala firme rešava se sa računovođom i advokatom pre potpisivanja.' },
+      { kind: 'p', text: 'Sama računica je jednostavna. Vrednost firme pre ulaganja plus uplata daje vrednost posle ulaganja, a investitorov udeo je uplata podeljena vrednošću posle ulaganja. Primer sa izmišljenim brojevima: firma vredi 2.000.000 evra, investitor uplaćuje 500.000 evra. Vrednost posle ulaganja je 2.500.000 evra, investitor dobija 20%, a postojeći vlasnici zajedno 80%. Dva člana koja su imala 60% i 40% posle ulaganja imaju 48% i 32%. Vrednost njihovih udela ostaje 1.200.000 i 800.000 evra, jer je novac ostao u firmi.' },
+      {
+        kind: 'bars',
+        title: 'Udeo investitora za 500.000 evra, po vrednosti firme pre ulaganja (%)',
+        unit: '%',
+        items: [
+          { label: '1,0 mil. €', value: 33.3 },
+          { label: '1,5 mil. €', value: 25 },
+          { label: '2,0 mil. €', value: 20 },
+          { label: '3,0 mil. €', value: 14.3 },
+        ],
+        note: 'Izmišljeni brojevi. Udeo = uplata / (vrednost pre ulaganja + uplata).',
+      },
+      { kind: 'p', text: 'Razlika između vrednosti od milion i tri miliona evra je razlika između trećine firme i sedmine. Zato se o vrednosti pre ulaganja pregovara duže nego o bilo čemu drugom, a priprema je ista kao kod prodaje: uređeni brojevi, [normalizovana EBITDA](insights/normalised-ebitda-adjustments-buyers-accept) i procena koja izdrži proveru, o čemu je više u tekstu o [proceni vrednosti firme](insights/how-to-value-a-business).' },
+      { kind: 'h2', text: 'Nenovčani ulog' },
+      { kind: 'p', text: 'Investitor ponekad umesto novca unosi opremu, nepokretnost ili pravo. Vrednost takvog uloga kod d.o.o. utvrđuje jedini član ili svi članovi sporazumno, ili procena ovlašćenog sudskog veštaka, revizora ili drugog ovlašćenog stručnog lica (članovi 50 i 51). Procena ne sme biti starija od godinu dana od unosa uloga i registruje se. Sporazumna vrednost je brža, ali nosi rizik: ako firma kasnije ne može da izmiruje obaveze u redovnom toku poslovanja, poverilac može tražiti od suda da utvrdi stvarnu vrednost uloga, i član koji je ulog precenio doplaćuje razliku firmi (član 59). Taj zahtev može se podneti u roku od pet godina od unosa.' },
+      { kind: 'h2', text: 'Registracija' },
+      { kind: 'p', text: 'Povećanje se registruje u Agenciji za privredne registre. Za akcionarska društva zakon izričito kaže da se kapital smatra povećanim danom registracije (član 300), a ta pravila se na d.o.o. primenjuju shodno. Investitor zato po pravilu uplaćuje na račun firme pod uslovom da se povećanje registruje, ili preko eskrou računa, a ugovor određuje šta se dešava ako registracija ne prođe do dogovorenog dana.' },
+      { kind: 'h2', text: 'Šta investitor traži u ugovoru' },
+      { kind: 'p', text: 'Ugovor o ulaganju i ugovor između članova uređuju ono što zakon ostavlja otvorenim. Investitor sa manjinskim udelom obično traži:' },
+      { kind: 'ul', items: [
+        'Pravo veta na odluke koje menjaju ono u šta je uložio: novo zaduženje iznad određenog iznosa, prodaju bitne imovine, promenu delatnosti, novu dokapitalizaciju po nižoj vrednosti.',
+        'Redovno izveštavanje: mesečne ili kvartalne finansijske izveštaje i budžet.',
+        'Pravo da proda zajedno sa većinskim vlasnikom kada on prodaje (tag along) i, sa druge strane, obavezu da se pridruži prodaji kada većina nađe kupca za celu firmu (drag along).',
+        'Mesto u upravi ili pravo da imenuje direktora finansija.',
+        'Put izlaska: rok posle koga može da traži prodaju firme ili otkup svog udela.',
+      ] },
+      { kind: 'p', text: 'Pravila koja treba da obavezuju firmu unose se u osnivački akt, jer ugovor između članova obavezuje samo one koji su ga potpisali. Kada su glasovi srazmerni udelima, dvotrećinska većina iz člana 211 investitoru sa više od trećine glasova daje veto na promene kapitala, statusne promene i raspodelu dobiti i bez posebne odredbe. Vlasnik koji proda 25% i zadrži 75% zadržava kontrolu nad tim odlukama; vlasnik koji proda 35% je gubi.' },
+      { kind: 'h2', text: 'Gde dalje' },
+      { kind: 'links', items: [
+        { label: 'Finansiranje rasta: dokapitalizacija ili kredit', to: 'insights/growth-capital-equity-vs-debt' },
+        { label: 'Fond ili strateški kupac', to: 'insights/fund-or-strategic-buyer-what-differs' },
+        { label: 'Procena vrednosti firme', to: 'insights/how-to-value-a-business' },
+        { label: 'Prodaja DOO firme: postupak prenosa udela', to: 'insights/selling-a-doo-share-transfer-procedure' },
+      ] },
+      { kind: 'p', text: 'Tekst opisuje zakonska pravila i nije pravni ni poreski savet za konkretnu transakciju.' },
+    ],
+    faq: [
+      { question: 'Kojom većinom se donosi odluka o dokapitalizaciji doo?', answer: 'Dvotrećinskom većinom od ukupnog broja glasova svih članova (član 211 Zakona o privrednim društvima), osim ako osnivački akt predviđa drugačiju većinu, koja ne može biti manja od obične većine ukupnog broja glasova.' },
+      { question: 'Da li postojeći članovi moraju da učestvuju u dokapitalizaciji?', answer: 'Ne moraju. Imaju pravo prečeg upisa srazmerno udelima, osim ako osnivački akt određuje drugačije. Član koji to pravo ne iskoristi zadržava udeo, ali sa manjim procentom.' },
+      { question: 'Kako se računa udeo investitora?', answer: 'Uplata se deli vrednošću firme posle ulaganja, odnosno vrednošću pre ulaganja uvećanom za uplatu. Za 500.000 evra u firmu koja vredi dva miliona evra investitor dobija 20%.' },
+      { question: 'Može li se pozajmica vlasnika pretvoriti u kapital?', answer: 'Može, konverzijom potraživanja prema društvu u osnovni kapital (član 146 stav 1 tačka 3 Zakona o privrednim društvima).' },
+    ],
+  },
+  {
+    slug: 'director-and-owner-liability-near-insolvency',
+    date: '2026-12-21',
+    author: 'stefan-petrovic',
+    title: 'Odgovornost direktora i vlasnika kada firma ne može da plaća',
+    description:
+      'Kada firma ne plaća: dužnost pažnje direktora, probijanje pravne ličnosti, pobijanje isplata u stečaju (6 i 12 meseci, 5 godina) i krivična dela.',
+    keywords: [
+      'odgovornost direktora doo',
+      'odgovornost osnivača doo za dugove',
+      'probijanje pravne ličnosti',
+      'pobijanje pravnih radnji stečaj',
+      'odgovornost direktora za dugove firme',
+      'firma ne može da plaća',
+    ],
+    cover: {
+      src: '/images/team/stefan-petrovic-advokat-beograd.jpg',
+      alt: 'Stefan Petrović, advokat, za stolom sa zastavom Srbije',
+      caption: 'Stefan Petrović, advokat i partner.',
+      person: 'stefan-petrovic',
+    },
+    body: [
+      { kind: 'p', text: 'Vlasnik i direktor d.o.o. po pravilu ne odgovaraju za dugove firme. To pravilo važi i kada firma prestane da plaća, ali ga je u mesecima pred stečaj najlakše izgubiti. Odluke koje tada deluju razumno, kao vraćanje pozajmice vlasniku ili isplata dobavljača od koga posao zavisi, kasnije pregleda stečajni upravnik, a zakon mu dozvoljava da gleda unazad do pet godina. Ovo su pravila koja tada odlučuju.' },
+      { kind: 'h2', text: 'Kada firma postaje nesposobna za plaćanje' },
+      { kind: 'p', text: 'Zakon o stečaju poznaje četiri stečajna razloga (član 11). Najčešći je trajnija nesposobnost plaćanja: firma ne može da izmiri novčanu obavezu u roku od 45 dana od dospelosti, ili potpuno obustavi sva plaćanja u neprekidnom trajanju od 30 dana. Preteća nesposobnost plaćanja postoji kada firma učini verovatnim da postojeće obaveze neće moći da ispuni po dospeću, a prezaduženost kada je imovina manja od obaveza. Pragovi su niski. Jedna faktura neplaćena 45 dana formalno ispunjava prvi uslov. Stečaj time nije neizbežan, ali od tog trenutka svaka isplata može kasnije da bude preispitana.' },
+      { kind: 'p', text: 'Kada postoji stečajni razlog, predlog za pokretanje stečaja podnosi i sam dužnik (član 55). U d.o.o. odluku o podnošenju predloga donosi skupština dvotrećinskom većinom ukupnog broja glasova (član 211 Zakona o privrednim društvima). Kako izgledaju prve nedelje blokade i koje opcije postoje pre stečaja opisano je u tekstu o [firmi u blokadi](insights/company-account-frozen-what-happens-next).' },
+      { kind: 'h2', text: 'Direktor: dužnost pažnje' },
+      { kind: 'p', text: 'Direktor je dužan da posao obavlja savesno, sa pažnjom dobrog privrednika i u razumnom uverenju da deluje u najboljem interesu društva (član 63 Zakona o privrednim društvima). Merilo je razumno pažljivo lice sa znanjem i iskustvom koje se od direktora može očekivati, a direktor može da se osloni na mišljenje stručnjaka za koje razumno veruje da su savesni. Direktor koji dokaže da je tako postupao ne odgovara za štetu koja iz toga nastane za društvo.' },
+      { kind: 'p', text: 'Ta dužnost postoji prema društvu, i tužbu zbog njene povrede podnosi društvo (član 64), u roku od šest meseci od saznanja, a najkasnije pet godina od povrede (član 77). Srpski zakon ne propisuje posebnu dužnost direktora prema poveriocima u periodu pre stečaja, kakvu imaju neka evropska prava. U praksi to menja manje nego što izgleda, jer posle otvaranja stečaja firmom upravlja stečajni upravnik, koji tužbu društva može da podnese. Direktor se zato brani onim što je tada zapisano: zapisnicima sa sednica, projekcijama novčanog toka na koje se oslanjao, mišljenjima savetnika. Odluka doneta na osnovu tih dokumenata i obrazložena u zapisniku izdrži proveru i godinama kasnije. Ista odluka bez papira retko.' },
+      { kind: 'h2', text: 'Vlasnik: probijanje pravne ličnosti' },
+      { kind: 'p', text: 'Član d.o.o. koji zloupotrebi pravilo o ograničenoj odgovornosti odgovara za obaveze društva svojom imovinom (član 18 Zakona o privrednim društvima). Zakon navodi slučajeve u kojima se smatra da zloupotreba postoji, između ostalog kada član koristi imovinu društva kao ličnu, kada koristi društvo radi oštećenja poverilaca, i kada radi koristi za sebe ili drugog umanji imovinu društva iako je znao ili morao znati da društvo neće moći da izvršava obaveze. Poslednji slučaj je onaj koji se otvara u mesecima pred stečaj: isplata vlasniku, vozilo ili nepokretnost prenete na povezanu firmu, otpis potraživanja od člana. Poverilac tužbu podnosi u roku od šest meseci od saznanja za zloupotrebu, a najkasnije pet godina od nje.' },
+      { kind: 'h2', text: 'Isplate koje stečajni upravnik vraća' },
+      { kind: 'p', text: 'Pobijanje pravnih radnji (članovi 119 do 130 Zakona o stečaju) omogućava stečajnom upravniku i poveriocima da obore isplate i poslove iz perioda pre stečaja, a druga strana vraća ono što je dobila. Rokovi se računaju unazad od podnošenja predloga za pokretanje stečaja.' },
+      {
+        kind: 'table',
+        caption: 'Koliko unazad se isplate i poslovi mogu pobijati',
+        head: ['Rok unazad', 'Šta se pobija', 'Uslov'],
+        rows: [
+          ['6 meseci', 'Uobičajeno namirenje: plaćanje duga o dospeću, davanje obezbeđenja (član 120)', 'Firma je bila nesposobna za plaćanje, a poverilac je to znao ili morao znati'],
+          ['6 meseci', 'Poslovi kojima se poverioci neposredno oštećuju (član 122)', 'Firma je bila nesposobna za plaćanje, a saugovarač je to znao'],
+          ['12 meseci', 'Neuobičajeno namirenje: plaćanje pre roka, na način ili uz obezbeđenje na koje poverilac nije imao pravo (član 121)', 'Bez uslova o nesposobnosti plaćanja'],
+          ['5 godina', 'Poslovi sa namerom oštećenja poverilaca (član 123)', 'Saugovarač je znao za nameru; pretpostavlja se kod poslova bez naknade ili uz neznatnu naknadu'],
+        ],
+        note: 'Rokovi se računaju od dana podnošenja predloga za pokretanje stečajnog postupka. Pod uslovima iz članova 120 i 122 pobijaju se i radnje preduzete posle predloga.',
+      },
+      { kind: 'p', text: 'Dve odredbe pogađaju upravo vlasnike i direktore. Povezanim licima smatraju se direktor, članovi organa upravljanja i nadzora, član sa značajnim učešćem u kapitalu, kao i njihovi srodnici i bračni drugovi (član 125), a za povezano lice se smatra da je znalo za nesposobnost plaćanja (član 120). Uslov znanja koji štiti običnog dobavljača vlasniku zato ne pomaže. Drugo, ako je firma u poslednjoj godini pre otvaranja stečaja vratila zajam povezanom licu, smatra se da je izvršila radnju namernog oštećenja poverilaca (član 123). Vlasnik koji je firmi pozajmio novac i vratio ga sebi nekoliko meseci pred stečaj po pravilu ga vraća u stečajnu masu. Za ostale poverioce znanje se pretpostavlja kada je račun dužnika bio u neprekidnoj blokadi najmanje 30 dana (član 120).' },
+      { kind: 'h2', text: 'Krivična dela' },
+      { kind: 'p', text: 'Krivični zakonik propisuje posebna dela za ovaj period. Prouzrokovanje stečaja (član 232) čini odgovorno lice koje rasipanjem imovine, prodajom ispod vrednosti, prekomernim zaduživanjem, nesavesnim zaključivanjem ugovora ili propuštanjem naplate potraživanja prouzrokuje stečaj i time drugome nanese štetu; kazna je od šest meseci do pet godina. Oštećenje poverilaca (član 233) čini lice koje, znajući da firma ne može da plaća, isplatom ili na drugi način stavi jednog poverioca u povoljniji položaj i time znatno ošteti drugog; kazna je od tri meseca do tri godine, a za teže oblike do osam godina.' },
+      { kind: 'h2', text: 'Šta raditi kada brojevi krenu nadole' },
+      { kind: 'ul', items: [
+        'Projekcija novčanog toka po nedeljama za narednih 13 nedelja, redovno ažurirana, kao osnov za svaku odluku o plaćanju.',
+        'Zapisnik za svaku veću odluku: šta je odlučeno, na osnovu kojih brojeva i čijeg mišljenja.',
+        'Bez vraćanja pozajmica vlasniku, isplate dobiti i poslova sa povezanim licima dok traje problem sa likvidnošću.',
+        'Plaćanje poverilaca po redosledu dospeća, bez povlašćivanja onih sa kojima postoje lične veze.',
+        'Rano uključivanje savetnika, dok firma još plaća i opcije su najšire, o čemu je više u tekstu o [restrukturiranju ili prodaji pod pritiskom](insights/restructuring-or-selling-a-company-under-pressure).',
+      ] },
+      { kind: 'h2', text: 'Gde dalje' },
+      { kind: 'links', items: [
+        { label: 'Firma u blokadi: šta sledi', to: 'insights/company-account-frozen-what-happens-next' },
+        { label: 'Restrukturiranje ili prodaja pod pritiskom', to: 'insights/restructuring-or-selling-a-company-under-pressure' },
+        { label: 'Naplata potraživanja od firme u problemima', to: 'insights/collecting-debt-from-a-distressed-company' },
+        { label: 'Kupovina iz stečaja: šta se dobija', to: 'insights/buying-out-of-bankruptcy-what-you-get' },
+      ] },
+      { kind: 'p', text: 'Tekst opisuje zakonska pravila i nije pravni savet za konkretnu situaciju.' },
+    ],
+    faq: [
+      { question: 'Da li direktor doo odgovara za dugove firme?', answer: 'Ne neposredno. Direktor odgovara društvu za štetu nastalu povredom dužnosti pažnje (članovi 63 i 64 Zakona o privrednim društvima), a krivično ako prouzrokuje stečaj ili ošteti poverioce (članovi 232 i 233 Krivičnog zakonika).' },
+      { question: 'Kada vlasnik doo odgovara za dugove firme?', answer: 'Kada zloupotrebi ograničenu odgovornost, na primer koristi imovinu firme kao ličnu ili je umanji u svoju korist znajući da firma neće moći da plaća (član 18 Zakona o privrednim društvima). Poverilac tužbu podnosi u roku od šest meseci od saznanja, a najkasnije pet godina od zloupotrebe.' },
+      { question: 'Može li stečajni upravnik da vrati novac koji je vlasnik povukao iz firme?', answer: 'Može, pobijanjem. Vraćanje zajma vlasniku u poslednjoj godini pre otvaranja stečaja smatra se radnjom namernog oštećenja poverilaca, a takve radnje se pobijaju unazad do pet godina.' },
+      { question: 'Kada je firma nesposobna za plaćanje?', answer: 'Kada ne može da izmiri novčanu obavezu u roku od 45 dana od dospelosti, ili potpuno obustavi sva plaćanja u trajanju od 30 dana (član 11 Zakona o stečaju).' },
+    ],
+  },
+];
