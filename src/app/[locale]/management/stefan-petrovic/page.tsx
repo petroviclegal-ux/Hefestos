@@ -46,6 +46,7 @@ const PHOTOS = {
   standing: '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg',
   armsCrossed: '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg',
   laptop: '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg',
+  formal: '/images/team/stefan-petrovic-advokat-portret.jpg',
 };
 
 type Copy = {
@@ -92,6 +93,11 @@ const COPY: Record<Locale, Copy> = {
         src: PHOTOS.laptop,
         alt: 'Stefan Petrović, advokat i partner, za stolom sa laptopom',
         caption: 'Stefan Petrović, advokat i partner.',
+      },
+      {
+        src: PHOTOS.formal,
+        alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u, portret',
+        caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
       },
       {
         src: PHOTOS.mindClub,
@@ -148,6 +154,11 @@ const COPY: Record<Locale, Copy> = {
         src: PHOTOS.laptop,
         alt: 'Stefan Petrović, lawyer and partner, at a desk with a laptop',
         caption: 'Stefan Petrović, lawyer and partner.',
+      },
+      {
+        src: PHOTOS.formal,
+        alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital, portrait',
+        caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
       },
       {
         src: PHOTOS.mindClub,
@@ -293,7 +304,7 @@ export default function StefanPetrovicPage({ params }: { params: { locale: strin
                 <img
                   src={g.src}
                   alt={g.alt}
-                  className={`w-full object-cover ${g.src === PHOTOS.desk || g.src === PHOTOS.standing ? 'aspect-[3/2] object-top' : 'aspect-[3/2]'}`}
+                  className={`w-full object-cover ${g.src === PHOTOS.desk || g.src === PHOTOS.standing || g.src === PHOTOS.formal ? 'aspect-[3/2] object-top' : 'aspect-[3/2]'}`}
                   loading="lazy"
                   decoding="async"
                 />

@@ -13,6 +13,7 @@ import type { Article } from './insights';
  */
 
 const LAPTOP = '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg';
+const PORTRAIT = '/images/team/stefan-petrovic-advokat-osnivaci-doo.jpg';
 const STANDING = '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg';
 
 export const partnersEn: Article[] = [
@@ -115,8 +116,8 @@ export const partnersEn: Article[] = [
       'compensation for share Serbia',
     ],
     cover: {
-      src: STANDING,
-      alt: 'Stefan Petrović, lawyer and partner, standing beside the Serbian flag',
+      src: PORTRAIT,
+      alt: 'Stefan Petrović, lawyer and partner, portrait',
       caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
       person: 'stefan-petrovic',
     },
@@ -281,8 +282,8 @@ export const partnersSr: Article[] = [
       'izlazak iz firme',
     ],
     cover: {
-      src: STANDING,
-      alt: 'Stefan Petrović, advokat i partner, pored zastave Srbije',
+      src: PORTRAIT,
+      alt: 'Stefan Petrović, advokat i partner, portret',
       caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
       person: 'stefan-petrovic',
     },
