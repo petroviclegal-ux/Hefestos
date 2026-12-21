@@ -308,7 +308,7 @@ export default function StefanPetrovicPage({ params }: { params: { locale: strin
         <Container>
           <h2 className="font-serif text-2xl text-ink sm:text-3xl">{copy.articlesHeading}</h2>
           <ul className="mt-10 grid gap-x-10 gap-y-6 sm:grid-cols-2">
-            {signed.slice(0, 12).map((a) => (
+            {signed.map((a) => (
               <li key={a.slug}>
                 <Link
                   href={`${href(locale, NAV_PATHS.insights)}${a.slug}/`}
