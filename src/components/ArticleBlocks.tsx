@@ -328,6 +328,24 @@ export function ArticleBlock({ block, locale }: { block: Block; locale: Locale }
       return <h2>{block.text}</h2>;
     case 'h3':
       return <h3>{block.text}</h3>;
+    case 'image':
+      return (
+        <figure className="not-prose my-8">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={block.src}
+            alt={block.alt}
+            className="aspect-[3/2] w-full bg-bone-200/50 object-cover"
+            loading="lazy"
+            decoding="async"
+          />
+          {block.caption ? (
+            <figcaption className="mt-3 text-xs font-sans uppercase tracking-[0.14em] text-ink/45">
+              {block.caption}
+            </figcaption>
+          ) : null}
+        </figure>
+      );
     case 'ul':
       return (
         <ul>

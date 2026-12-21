@@ -41,7 +41,8 @@ export function GET(): Response {
 
     for (const a of getArticles(locale)) {
       if (!a.cover) continue;
-      entries.push({ loc: pageUrl(locale, `${NAV_PATHS.insights}/${a.slug}`), images: [a.cover.src] });
+      const inBody = a.body.flatMap((b) => (b.kind === 'image' ? [b.src] : []));
+      entries.push({ loc: pageUrl(locale, `${NAV_PATHS.insights}/${a.slug}`), images: [a.cover.src, ...inBody] });
     }
   }
 

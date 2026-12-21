@@ -18,7 +18,7 @@ import type { Article } from './insights';
 export const ownersEn: Article[] = [
   {
     slug: 'capital-increase-in-a-serbian-doo',
-    date: '2026-12-21',
+    date: '2026-02-18',
     author: 'stefan-petrovic',
     title: 'Capital Increase in a Serbian d.o.o.: Procedure and Dilution',
     description:
@@ -91,7 +91,7 @@ export const ownersEn: Article[] = [
   },
   {
     slug: 'director-and-owner-liability-near-insolvency',
-    date: '2026-12-21',
+    date: '2026-03-18',
     author: 'stefan-petrovic',
     title: 'Director and Owner Liability When a Serbian Company Cannot Pay',
     description:
@@ -165,7 +165,7 @@ export const ownersEn: Article[] = [
 export const ownersSr: Article[] = [
   {
     slug: 'capital-increase-in-a-serbian-doo',
-    date: '2026-12-21',
+    date: '2026-02-18',
     author: 'stefan-petrovic',
     title: 'Dokapitalizacija DOO: postupak, odluka i udeo investitora',
     description:
@@ -239,7 +239,7 @@ export const ownersSr: Article[] = [
   },
   {
     slug: 'director-and-owner-liability-near-insolvency',
-    date: '2026-12-21',
+    date: '2026-03-18',
     author: 'stefan-petrovic',
     title: 'Odgovornost direktora i vlasnika kada firma ne može da plaća',
     description:

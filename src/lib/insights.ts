@@ -4,6 +4,7 @@ import { teamEn, teamSr } from './insights-team';
 import { gulfEn, gulfSr } from './insights-gulf';
 import { sanctionsEn, sanctionsSr } from './insights-sanctions';
 import { ownersEn, ownersSr } from './insights-owners';
+import { partnersEn, partnersSr } from './insights-partners';
 
 /**
  * Bilingual "Insights" articles — the site's SEO content engine. Each article
@@ -26,6 +27,11 @@ export type Block =
   | { kind: 'p'; text: string }
   | { kind: 'h2'; text: string }
   | { kind: 'h3'; text: string }
+  /**
+   * A photograph inside the body, for a second picture beyond the cover.
+   * Listed in /image-sitemap.xml with the article.
+   */
+  | { kind: 'image'; src: string; alt: string; caption?: string }
   | { kind: 'ul'; items: string[] }
   /**
    * A list of internal links. `to` is a locale-neutral segment — 'services',
@@ -2804,8 +2810,8 @@ const sr: Article[] = [
 ];
 
 const byLocale: Record<Locale, Article[]> = {
-  en: [...en, ...saleEn, ...teamEn, ...gulfEn, ...sanctionsEn, ...ownersEn],
-  sr: [...sr, ...saleSr, ...teamSr, ...gulfSr, ...sanctionsSr, ...ownersSr],
+  en: [...en, ...saleEn, ...teamEn, ...gulfEn, ...sanctionsEn, ...ownersEn, ...partnersEn],
+  sr: [...sr, ...saleSr, ...teamSr, ...gulfSr, ...sanctionsSr, ...ownersSr, ...partnersSr],
 };
 
 /** Slug of the person who signs an article, or undefined for unsigned ones. */
