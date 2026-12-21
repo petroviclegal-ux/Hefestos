@@ -12,7 +12,7 @@ import type { Article } from './insights';
  * figures and say so.
  */
 
-const LAPTOP = '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg';
+const SPEAKING = '/images/team/stefan-petrovic-advokat-restrukturiranje.jpg';
 const PORTRAIT = '/images/team/stefan-petrovic-advokat-osnivaci-doo.jpg';
 const STANDING = '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg';
 
@@ -32,8 +32,8 @@ export const partnersEn: Article[] = [
       'debt restructuring Serbia',
     ],
     cover: {
-      src: LAPTOP,
-      alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital, at a desk with a laptop',
+      src: SPEAKING,
+      alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital, speaking at a microphone',
       caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
       person: 'stefan-petrovic',
     },
@@ -197,8 +197,8 @@ export const partnersSr: Article[] = [
       'stečaj reorganizacija',
     ],
     cover: {
-      src: LAPTOP,
-      alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u, za stolom sa laptopom',
+      src: SPEAKING,
+      alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u, govori za mikrofonom',
       caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
       person: 'stefan-petrovic',
     },

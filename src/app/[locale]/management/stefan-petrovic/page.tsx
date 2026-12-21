@@ -47,6 +47,7 @@ const PHOTOS = {
   armsCrossed: '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg',
   laptop: '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg',
   formal: '/images/team/stefan-petrovic-advokat-portret.jpg',
+  speaking: '/images/team/stefan-petrovic-advokat-restrukturiranje.jpg',
 };
 
 type Copy = {
@@ -97,6 +98,11 @@ const COPY: Record<Locale, Copy> = {
       {
         src: PHOTOS.formal,
         alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u, portret',
+        caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
+      },
+      {
+        src: PHOTOS.speaking,
+        alt: 'Stefan Petrović, advokat i partner, govori za mikrofonom',
         caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
       },
       {
@@ -158,6 +164,11 @@ const COPY: Record<Locale, Copy> = {
       {
         src: PHOTOS.formal,
         alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital, portrait',
+        caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
+      },
+      {
+        src: PHOTOS.speaking,
+        alt: 'Stefan Petrović, lawyer and partner, speaking at a microphone',
         caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
       },
       {
