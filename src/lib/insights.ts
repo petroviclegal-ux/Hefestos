@@ -148,7 +148,7 @@ const en: Article[] = [
       'sell-side advisory',
       'business sale',
     ],
-    cover: { src: '/images/team/stefan-petrovic-legal-pro-forum-2025.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/sell-company.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Selling a company is one of the most significant financial events in an owner’s life. Done well, a structured sale process maximises value, protects confidentiality and gets the transaction across the line on the best available terms. Done poorly, it can destroy value and consume years. This guide sets out the core stages of a professionally-run sell-side process.' },
       { kind: 'h2', text: '1. Preparation and positioning' },
@@ -183,7 +183,7 @@ const en: Article[] = [
       'sell-side',
       'buy-side',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-restrukturiranje.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/ma-advisor.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'An M&A advisor (or investment bank) guides companies, shareholders and investors through mergers, acquisitions, capital raises and other strategic transactions. Their role is part strategist, part project manager and part negotiator — and a good one earns their fee many times over.' },
       { kind: 'h2', text: 'Core responsibilities' },
@@ -217,7 +217,7 @@ const en: Article[] = [
       'EBITDA multiple',
       'valuation methods',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/valuation.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'In a sale, a company is worth the price a buyer pays for the shares, which seldom matches the equity on the balance sheet. The buyer pays for the cash flow the business generates, adjusted for the risk it takes on. Valuation therefore starts from earnings, and the balance sheet is used to get from enterprise value to the price of the shares.' },
       { kind: 'h2', text: 'Three methods and when each is used' },
@@ -297,7 +297,7 @@ const en: Article[] = [
       'business readiness',
       'M&A preparation',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/prepare.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Most owners think about the sale process — the buyers, the negotiation, the price. But the work that most reliably increases value happens earlier, in the six to twelve months before a company goes to market. Preparation is where value is created; the process is where it is captured.' },
       { kind: 'h2', text: 'Put the financials in order' },
@@ -330,7 +330,7 @@ const en: Article[] = [
       'data room',
       'sell-side preparation',
     ],
-    cover: { src: '/images/team/stefan-petrovic-legal-pro-forum-2025.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/due-diligence.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Due diligence is the buyer’s examination of the company after an offer is accepted and before the agreement is signed. It usually takes six to ten weeks and is the most demanding part of the process for the seller, because the buyer has exclusivity and can turn any finding into a lower price, a warranty or a condition.' },
       { kind: 'p', text: 'The buyer brings financial, legal and tax teams, and for industrial businesses technical or environmental ones too. All of them work from what the seller places in the virtual data room and from answers to written questions.' },
@@ -381,7 +381,7 @@ const en: Article[] = [
     description:
       'Sell-side and buy-side advisory sit on opposite ends of a transaction. Understanding each clarifies what an adviser actually does for you.',
     keywords: ['sell-side', 'buy-side', 'M&A advisory', 'mergers and acquisitions', 'deal process'],
-    cover: { src: '/images/team/stefan-petrovic-panel-legal-pro-forum.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/sell-side-buy-side.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'In every acquisition there are two sides — a seller and a buyer — and an adviser typically represents one of them. The distinction between sell-side and buy-side work shapes the entire mandate: the objectives, the process, and how success is measured.' },
       { kind: 'h2', text: 'Sell-side advisory' },
@@ -406,7 +406,7 @@ const en: Article[] = [
       'sale process timing',
       'selling a business timeline',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-akcije.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/timeline.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'For a prepared mid-sized company a sale takes six to twelve months from decision to completion. The range is wide because the timing depends most on the state the company is in when it goes to market and on whether the deal needs a regulator’s approval.' },
       {
@@ -463,7 +463,7 @@ const en: Article[] = [
     description:
       'When buyer and seller disagree on value, an earn-out can bridge the gap — tying part of the price to future performance. Here is how they work.',
     keywords: ['earn-out', 'deferred consideration', 'valuation gap', 'M&A structuring', 'sale agreement'],
-    cover: { src: '/images/team/stefan-petrovic-panel-legal-pro-forum.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/earn-outs.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Buyers and sellers often disagree on value: the seller is confident about the future, the buyer is cautious. An earn-out is a common way to bridge that gap — a portion of the purchase price is deferred and paid only if the business hits agreed targets after completion.' },
       { kind: 'h2', text: 'How an earn-out works' },
@@ -486,7 +486,7 @@ const en: Article[] = [
     description:
       'Growing companies can raise equity, debt, or a mix of both. Each has a cost and a consequence. Here is how to think about the choice.',
     keywords: ['growth capital', 'equity vs debt', 'raising capital', 'company financing', 'capital structure'],
-    cover: { src: '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/growth-capital.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'When a company needs capital to grow, acquire or expand, it broadly has two options: raise equity by bringing in investors, or raise debt by borrowing. Most companies use a mix. The right balance depends on the business, its stage and its appetite for risk.' },
       { kind: 'h2', text: 'Equity' },
@@ -682,7 +682,7 @@ const en: Article[] = [
       'business exit',
       'succession planning',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/family-business.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Family businesses are different. A sale is not only a transaction but the transition of something built over a lifetime, often across generations. The financial questions are the same as in any sale; the human ones are not — and they shape both the decision and the process.' },
       { kind: 'h2', text: 'Why a family business is different' },
@@ -717,7 +717,7 @@ const en: Article[] = [
       'retainer fee',
       'transaction costs',
     ],
-    cover: { src: '/images/team/stefan-petrovic-legal-mind-club-2026.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/cost-of-sale.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'It is one of the first questions owners ask, and one of the last they get a straight answer to. The cost of selling a company is usually lower than owners fear and far less important than what a well-run process delivers — but it should be understood in full, and in writing, before any mandate is signed.' },
       { kind: 'h2', text: 'What you are actually paying for' },
@@ -757,7 +757,7 @@ const en: Article[] = [
       'selling a company in difficulty',
       'turnaround advisory',
     ],
-    cover: { src: '/images/team/stefan-petrovic-hefestos-capital-beograd.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/restructuring.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Few owners call an adviser on a good day. By the time pressure is visible in the cash flow, the number of available options has already started to fall — and it keeps falling. Knowing what those options are, and the order in which they close, is often the difference between a restructuring that works and a forced sale at the bottom of the cycle.' },
       { kind: 'h2', text: 'The signs that options are narrowing' },
@@ -839,7 +839,7 @@ const en: Article[] = [
       'working capital adjustment',
       'selling a company',
     ],
-    cover: { src: '/images/team/stefan-petrovic-legal-mind-club-2026.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/sale-agreement.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Owners spend months on the number in the offer letter and a few weeks on the document that determines what they are actually paid. The gap between those two figures is rarely small, and it is created almost entirely in the sale and purchase agreement — in the price mechanism, the warranties and the money held back after completion. This is a guide to the mechanics, written for sellers rather than for lawyers.' },
       { kind: 'h2', text: 'From the offer to the amount you receive' },
@@ -898,7 +898,7 @@ const en: Article[] = [
       'acquisition financing',
       'company acquisition',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/buy-company.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Most acquisitions begin the wrong way round. A broker sends a teaser, the numbers look reasonable, and a company that had no acquisition plan finds itself six weeks into a process it did not choose. A buy-side mandate reverses that sequence: decide what the acquisition has to achieve, then go looking for the company that achieves it. This guide covers the process from that decision through to the first year of ownership.' },
       { kind: 'h2', text: 'Start with the acquisition thesis' },
@@ -945,7 +945,7 @@ const en: Article[] = [
       'raising capital',
       'company valuation',
     ],
-    cover: { src: '/images/team/stefan-petrovic-hefestos-capital-beograd.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/corporate-finance.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Corporate finance sounds like a department in a large company. It is better understood as a set of decisions that every business makes, whether or not anyone in it uses the term: what to put money into, where that money comes from, and what happens to the profit once it arrives. A company with two hundred employees and no finance director still makes all three decisions, usually implicitly, and usually without ever testing them against an alternative.' },
       { kind: 'h2', text: 'The three questions' },
@@ -1004,7 +1004,7 @@ const en: Article[] = [
       'business valuation',
       'selling a business',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-akcije.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/ebitda.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Price in a negotiation is almost always expressed as a multiple of EBITDA. The trap is that buyer and seller rarely compute the same EBITDA. In the mid-market the gap between the two figures routinely runs to fifteen or thirty per cent, and it is then multiplied, which turns it into a difference in price several times larger.' },
       { kind: 'h2', text: 'Why earnings are normalised at all' },
@@ -1051,7 +1051,7 @@ const en: Article[] = [
       'company liquidity',
       'financial advisory',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-osnivaci-doo.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/working-capital.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'When a company needs money, the first instinct is to look outside it, to a bank or an investor. In most businesses that carry stock and sell on credit, a significant amount is already inside, tied up in receivables and goods. That money is cheaper than any loan, because it carries no interest, needs no security and dilutes nobody. It only has to be released.' },
       { kind: 'h2', text: 'What working capital is' },
@@ -1091,7 +1091,7 @@ const en: Article[] = [
       'buy-side M&A',
       'vendor loan',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/acquisition-finance.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Buyers rarely pay for an acquisition entirely in cash. Part is borrowed, and that loan is not serviced by the buyer’s existing business but by the cash flow of the company being acquired. The bank therefore examines the target rather than the buyer’s enthusiasm, and how much it will lend sets the practical ceiling on the price the buyer can offer.' },
       { kind: 'h2', text: 'What the loan is repaid from' },
@@ -1140,7 +1140,7 @@ const en: Article[] = [
       'distressed M&A',
       'asset purchase',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-osnivaci-doo.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/bankruptcy-purchase.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Bankruptcy sales draw buyers with the promise of a low price. The price is lower, but for reasons that can be listed, and those reasons are the whole subject. A buyer who understands them gets a good deal. A buyer who looks only at the valuation and the opening price often acquires a problem worth more than the discount.' },
       { kind: 'h2', text: 'Two different things sold under the same name' },
@@ -1190,7 +1190,7 @@ const en: Article[] = [
       'equity rollover',
       'selling a business',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-osnivaci-doo.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/fund-or-strategic.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'When two serious offers arrive in a sale process, one from a trade buyer and one from a private equity fund, owners compare the numbers out of habit. The number is the least interesting part. What actually differs is what is asked of the owner after signing, what happens to the company and the people in it, and how likely the transaction is to close at all.' },
       { kind: 'h2', text: 'Who these two buyers are' },
@@ -1233,7 +1233,7 @@ const en: Article[] = [
       'liquidity crisis',
       'distressed company',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-akcije.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/account-frozen.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'A frozen account is a consequence rather than a cause. Someone has started enforced collection, and from that moment the company no longer controls its own money. Owners usually turn straight to the question of how to lift the freeze, when it is more useful first to understand how the mechanism works, because that determines what can be done at all and how much time genuinely remains.' },
       { kind: 'h2', text: 'What a freeze means in practice' },
@@ -1282,7 +1282,7 @@ const en: Article[] = [
       'creditor claim',
       'receivables',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-restrukturiranje.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/collecting-debt.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'A customer has stopped paying and the amount is large enough to hurt. The first question asked is how to collect, but the more useful one is what the receivable is actually worth and how much money and time is worth spending on it. The answer depends on the state the debtor is in, and that can be established in half an hour, for free.' },
       { kind: 'h2', text: 'Establish the debtor’s position first' },
@@ -1333,7 +1333,7 @@ const en: Article[] = [
       'liquidation value',
       'selling a business',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-pgp-legal.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/closing-or-selling.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'The decision to close a company is rarely taken for financial reasons. The owner is tired, there is nobody to take over, the business has shrunk or the industry has moved. Liquidation looks like a tidy ending, and owners often start it without once checking whether anyone would buy the company. That check takes two or three weeks and costs nothing, while the difference in outcome is frequently several times over.' },
       { kind: 'h2', text: 'What liquidation produces' },
@@ -1376,7 +1376,7 @@ const en: Article[] = [
       'heads of terms',
       'selling a business',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-pgp-legal.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/letter-of-intent.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'A letter of intent arrives after the first conversations and looks like a formality. It says it is non-binding, so it is read quickly and signed quickly, in the wish to move things along. In practice it is the document that sets the rules for the entire process that follows, and parts of it bind completely.' },
       { kind: 'h2', text: 'What it usually contains' },
@@ -1426,7 +1426,7 @@ const en: Article[] = [
       'trade secrets',
       'selling a business',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg', alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital', caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/confidentiality.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'The confidentiality agreement is the first document signed in a sale and usually the least read. It gets signed so the conversation can start, most often on a form the buyer brought. That piece of paper is the only thing standing between you and a competitor who has just seen your margins by customer.' },
       { kind: 'h2', text: 'What an NDA actually does' },
@@ -1479,7 +1479,7 @@ const sr: Article[] = [
       'prodaja firme u Srbiji',
       'spajanja i preuzimanja',
     ],
-    cover: { src: '/images/team/stefan-petrovic-legal-pro-forum-2025.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/sell-company.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Prodaja kompanije je jedan od najznačajnijih finansijskih događaja u životu vlasnika. Dobro vođen, strukturiran proces prodaje maksimizuje vrednost, štiti poverljivost i dovodi transakciju do cilja pod najboljim mogućim uslovima. Loše vođen, može uništiti vrednost i potrošiti godine. Ovaj vodič opisuje osnovne faze profesionalno vođenog procesa prodaje.' },
       { kind: 'h2', text: '1. Priprema i pozicioniranje' },
@@ -1514,7 +1514,7 @@ const sr: Article[] = [
       'prodaja firme',
       'posrednik u prodaji firme',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-restrukturiranje.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/ma-advisor.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'M&A savetnik (ili investiciona banka) vodi kompanije, akcionare i investitore kroz spajanja, akvizicije, prikupljanje kapitala i druge strateške transakcije. Njegova uloga je delom strateg, delom vođa projekta, a delom pregovarač — i dobar savetnik višestruko opravda svoju naknadu.' },
       { kind: 'h2', text: 'Osnovne odgovornosti' },
@@ -1549,7 +1549,7 @@ const sr: Article[] = [
       'metode procene vrednosti',
       'EBITDA multiplikator',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/valuation.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Vrednost firme u prodaji je cena koju kupac plaća za udeo, i ona retko odgovara kapitalu iz bilansa. Kupac plaća za novčani tok koji firma donosi, korigovan za rizik koji preuzima. Procena zato počinje od rezultata, a bilans služi da se iz vrednosti preduzeća izvede cena udela.' },
       { kind: 'h2', text: 'Tri metode i kada se koja koristi' },
@@ -1635,7 +1635,7 @@ const sr: Article[] = [
       'prodaja firme procedura',
       'prodaja firme u Srbiji',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/prepare.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Većina vlasnika razmišlja o samom procesu prodaje — o kupcima, pregovorima i ceni. Međutim, posao koji najpouzdanije podiže vrednost odvija se ranije, šest do dvanaest meseci pre izlaska na tržište. Vrednost se stvara u pripremi, a u procesu se samo realizuje.' },
       { kind: 'h2', text: 'Uredite finansije' },
@@ -1669,7 +1669,7 @@ const sr: Article[] = [
       'vendor due diligence',
       'data room',
     ],
-    cover: { src: '/images/team/stefan-petrovic-legal-pro-forum-2025.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/due-diligence.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Dubinska analiza je provera firme koju kupac sprovodi posle prihvaćene ponude, a pre potpisa ugovora. Traje najčešće šest do deset nedelja i za prodavca je najzahtevniji deo procesa, jer kupac u tom periodu ima ekskluzivitet i svaki nalaz može da pretvori u nižu cenu, garanciju ili uslov.' },
       { kind: 'p', text: 'Kupac angažuje finansijski, pravni i poreski tim, a kod industrijskih firmi i tehnički ili ekološki. Svi rade na osnovu dokumentacije koju prodavac postavi u virtuelnu sobu podataka (data room) i odgovora na pisana pitanja.' },
@@ -1724,7 +1724,7 @@ const sr: Article[] = [
     description:
       'Savetovanje na strani prodavca i na strani kupca nalaze se na suprotnim krajevima transakcije. Razumevanje razlike pojašnjava šta savetnik zaista radi za vas.',
     keywords: ['sell-side', 'buy-side', 'M&A savetovanje', 'spajanja i akvizicije', 'proces transakcije'],
-    cover: { src: '/images/team/stefan-petrovic-panel-legal-pro-forum.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/sell-side-buy-side.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'U svakoj akviziciji postoje dve strane — prodavac i kupac — a savetnik po pravilu zastupa jednu od njih. Razlika između rada na strani prodavca (sell-side) i na strani kupca (buy-side) oblikuje ceo mandat: ciljeve, proces i način na koji se meri uspeh.' },
       { kind: 'h2', text: 'Savetovanje na strani prodavca' },
@@ -1750,7 +1750,7 @@ const sr: Article[] = [
       'proces prodaje kompanije',
       'prodaja preduzeća',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-akcije.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/timeline.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Za pripremljenu firmu srednje veličine prodaja traje šest do dvanaest meseci od odluke do zatvaranja. Raspon je širok jer rok najviše zavisi od stanja u kome firma izlazi na tržište i od toga da li transakcija traži odobrenje nekog organa.' },
       {
@@ -1807,7 +1807,7 @@ const sr: Article[] = [
     description:
       'Kada se kupac i prodavac ne slažu oko vrednosti, earn-out može da premosti razliku — vezujući deo cene za buduće rezultate. Evo kako funkcioniše.',
     keywords: ['earn-out', 'odloženo plaćanje', 'razlika u proceni', 'M&A strukturiranje', 'ugovor o prodaji'],
-    cover: { src: '/images/team/stefan-petrovic-panel-legal-pro-forum.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/earn-outs.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Kupci i prodavci se često ne slažu oko vrednosti: prodavac je siguran u budućnost, kupac je oprezan. Earn-out je čest način da se ta razlika premosti — deo kupoprodajne cene se odlaže i plaća samo ako poslovanje ostvari dogovorene ciljeve nakon realizacije.' },
       { kind: 'h2', text: 'Kako earn-out funkcioniše' },
@@ -1830,7 +1830,7 @@ const sr: Article[] = [
     description:
       'Dokapitalizacija, bankarski kredit ili kombinacija. Šta svaki izvor finansiranja košta, šta traži zauzvrat i kako izabrati prema novčanom toku firme.',
     keywords: ['kapital za rast', 'vlasnički vs dužnički', 'prikupljanje kapitala', 'finansiranje kompanije', 'struktura kapitala'],
-    cover: { src: '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/growth-capital.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Kada je kompaniji potreban kapital za rast, akviziciju ili ekspanziju, u osnovi ima dve opcije: prikupiti vlasnički kapital uvođenjem investitora ili prikupiti dužnički kapital zaduživanjem. Većina kompanija koristi kombinaciju. Prava ravnoteža zavisi od poslovanja, njegove faze i sklonosti riziku.' },
       { kind: 'h2', text: 'Vlasnički kapital' },
@@ -2032,7 +2032,7 @@ const sr: Article[] = [
       'porodični biznis',
       'planiranje nasleđivanja',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/family-business.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Porodične firme su drugačije. Prodaja nije samo transakcija, već tranzicija nečega što je građeno čitavog života, često kroz generacije. Finansijska pitanja ista su kao u svakoj prodaji; ljudska nisu — a upravo ona oblikuju i odluku i sam proces.' },
       { kind: 'h2', text: 'Zašto je porodična firma drugačija' },
@@ -2067,7 +2067,7 @@ const sr: Article[] = [
       'naknade M&A savetnika',
       'troškovi prodaje firme',
     ],
-    cover: { src: '/images/team/stefan-petrovic-legal-mind-club-2026.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/cost-of-sale.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'To je jedno od prvih pitanja koje vlasnici postave, a jedno od poslednjih na koje dobiju jasan odgovor. Trošak prodaje kompanije po pravilu je manji nego što vlasnici očekuju i mnogo manje bitan od onoga što dobro vođen proces donosi — ali treba da bude u potpunosti razjašnjen, i to pisano, pre nego što se potpiše bilo kakav mandat.' },
       { kind: 'h2', text: 'Šta se zapravo plaća' },
@@ -2107,7 +2107,7 @@ const sr: Article[] = [
       'restrukturiranje kredita pravnog lica',
       'izlazak iz blokade',
     ],
-    cover: { src: '/images/team/stefan-petrovic-hefestos-capital-beograd.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/restructuring.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Malo vlasnika pozove savetnika na dobar dan. U trenutku kada se pritisak vidi u novčanom toku, broj raspoloživih opcija već je počeo da se smanjuje — i nastavlja da se smanjuje. Razumevanje koje su to opcije i kojim redom se zatvaraju često pravi razliku između restrukturiranja koje uspe i prinudne prodaje na dnu ciklusa.' },
       { kind: 'h2', text: 'Znaci da se prostor za manevar sužava' },
@@ -2189,7 +2189,7 @@ const sr: Article[] = [
       'escrow',
       'korekcija cene',
     ],
-    cover: { src: '/images/team/stefan-petrovic-legal-mind-club-2026.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/sale-agreement.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Vlasnici mesecima razgovaraju o iznosu iz ponude, a nekoliko nedelja o dokumentu koji određuje koliko će im zaista biti isplaćeno. Razlika između te dve cifre retko je mala, a nastaje gotovo u celosti u ugovoru o kupoprodaji udela — u mehanizmu cene, garancijama prodavca i novcu koji se zadržava nakon zatvaranja. Ovo je vodič kroz tu mehaniku, pisan za prodavce, a ne za pravnike.' },
       { kind: 'h2', text: 'Od ponude do iznosa koji dobijate' },
@@ -2248,7 +2248,7 @@ const sr: Article[] = [
       'akvizicija firme',
       'kupovina udela u doo',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-partner-hefestos.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/buy-company.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Većina akvizicija počinje obrnutim redosledom. Posrednik pošalje kratak profil, brojke deluju razumno, i kompanija koja nije imala nikakav plan kupovine nađe se šest nedelja duboko u procesu koji nije birala. Mandat sa kupovne strane taj redosled okreće: prvo se odluči šta akvizicija treba da postigne, pa se onda traži kompanija koja to postiže. Ovaj vodič prati proces od te odluke do prve godine vlasništva.' },
       { kind: 'h2', text: 'Počnite od akvizacione teze' },
@@ -2294,7 +2294,7 @@ const sr: Article[] = [
       'struktura kapitala',
       'procena vrednosti firme',
     ],
-    cover: { src: '/images/team/stefan-petrovic-hefestos-capital-beograd.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/corporate-finance.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Korporativne finansije zvuče kao sektor u velikoj kompaniji. Bolje ih je razumeti kao skup odluka koje donosi svaka firma, bez obzira na to da li iko u njoj koristi taj izraz: u šta uložiti novac, odakle taj novac dolazi i šta se dešava sa dobiti kada se pojavi. Kompanija sa dvesta zaposlenih i bez finansijskog direktora i dalje donosi sve tri odluke, najčešće prećutno i najčešće bez ijednog poređenja sa alternativom.' },
       { kind: 'h2', text: 'Tri pitanja' },
@@ -2353,7 +2353,7 @@ const sr: Article[] = [
       'procena vrednosti firme',
       'dobit pre kamata poreza i amortizacije',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-akcije.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/ebitda.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Cena firme se u pregovorima gotovo uvek izražava kao multiplikator EBITDA. Zamka je u tome što prodavac i kupac skoro nikada ne računaju istu EBITDA. Razlika između te dve cifre u srednjem segmentu tržišta redovno iznosi petnaest do trideset odsto, a onda se množi multiplikatorom, pa se pretvara u razliku u ceni koja je višestruko veća.' },
       { kind: 'h2', text: 'Zašto se dobit uopšte normalizuje' },
@@ -2400,7 +2400,7 @@ const sr: Article[] = [
       'likvidnost firme',
       'finansijsko savetovanje',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-osnivaci-doo.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/working-capital.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Kada firmi zatreba novac, prvi refleks je da se traži spolja, od banke ili investitora. Kod većine kompanija koje posluju sa zalihama i odloženim plaćanjem, značajan iznos već stoji unutra, vezan u potraživanjima i robi. Taj novac je jeftiniji od svakog kredita, jer nema kamatu, nema sredstvo obezbeđenja i ne razvodnjava vlasništvo. Treba ga samo osloboditi.' },
       { kind: 'h2', text: 'Šta je obrtni kapital' },
@@ -2440,7 +2440,7 @@ const sr: Article[] = [
       'kredit za firmu doo',
       'kupovina firme',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/acquisition-finance.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Kupci retko plaćaju akviziciju u celosti sopstvenim novcem. Deo se pozajmljuje, a taj kredit se ne otplaćuje iz kupčevog postojećeg posla nego iz novčanog toka firme koja se kupuje. Zbog toga banka gleda metu, a ne kupčev entuzijazam, i zbog toga koliko banka pozajmi u praksi postavlja gornju granicu cene koju kupac može da ponudi.' },
       { kind: 'h2', text: 'Iz čega se kredit vraća' },
@@ -2489,7 +2489,7 @@ const sr: Article[] = [
       'javno nadmetanje',
       'kupovina imovine',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-osnivaci-doo.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/bankruptcy-purchase.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Prodaje u stečaju privlače kupce obećanjem niske cene. Cena jeste niža, ali iz razloga koji se mogu nabrojati, a upravo ti razlozi čine celu temu. Kupac koji ih razume pravi dobar posao. Kupac koji gleda samo procenu vrednosti i početnu cenu često kupi problem koji je skuplji od uštede.' },
       { kind: 'h2', text: 'Dve različite stvari koje se zovu istim imenom' },
@@ -2539,7 +2539,7 @@ const sr: Article[] = [
       'prodaja većinskog udela',
       'prodaja firme',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-osnivaci-doo.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/fund-or-strategic.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Kada u procesu prodaje stignu dve ozbiljne ponude, jedna od strateškog kupca a druga od investicionog fonda, vlasnici ih po navici porede po iznosu. Iznos je najmanje zanimljiv deo. Ono što se stvarno razlikuje je šta se od vlasnika traži posle potpisa, šta se dešava sa firmom i sa ljudima, i koliko je verovatno da će posao uopšte biti zatvoren.' },
       { kind: 'h2', text: 'Ko su ta dva kupca' },
@@ -2582,7 +2582,7 @@ const sr: Article[] = [
       'koliko dugo firma može biti u blokadi',
       'firma u blokadi provera',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-akcije.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/account-frozen.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Blokada računa je posledica, ne uzrok. Neko je pokrenuo prinudnu naplatu i od tog trenutka firma više ne raspolaže sopstvenim novcem. Vlasnici se tada najčešće bave pitanjem kako da se blokada skine, a korisnije je prvo razumeti kako mehanizam radi, jer od toga zavisi šta se uopšte može uraditi i koliko vremena stvarno ostaje.' },
       { kind: 'h2', text: 'Šta blokada praktično znači' },
@@ -2631,7 +2631,7 @@ const sr: Article[] = [
       'otpis potraživanja',
       'naplata potraživanja',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-restrukturiranje.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/collecting-debt.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Kupac je prestao da plaća i iznos je dovoljno veliki da vam smeta. Pitanje koje se prvo postavlja je kako naplatiti, ali korisnije je pitati koliko to potraživanje uopšte vredi i koliko novca i vremena ima smisla uložiti u naplatu. Odgovor se razlikuje u zavisnosti od toga u kakvom je stanju dužnik, i to se utvrđuje za pola sata, besplatno.' },
       { kind: 'h2', text: 'Prvo utvrdite u kakvom je stanju dužnik' },
@@ -2682,7 +2682,7 @@ const sr: Article[] = [
       'likvidacija doo cena',
       'prodaja firme',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-pgp-legal.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/closing-or-selling.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Odluka da se firma ugasi retko se donosi iz finansijskih razloga. Vlasnik je umoran, nema ko da nastavi, posao se smanjio ili se promenila delatnost. Likvidacija deluje kao uredan kraj, i često se krene u nju a da se nijednom nije proverilo da li bi neko tu firmu kupio. Ta provera traje dve do tri nedelje i ne košta ništa, a razlika u ishodu zna da bude višestruka.' },
       { kind: 'h2', text: 'Šta se dobija likvidacijom' },
@@ -2725,7 +2725,7 @@ const sr: Article[] = [
       'neobavezujuća ponuda',
       'prodaja firme',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-pgp-legal.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/letter-of-intent.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Pismo o namerama stiže posle prvih razgovora i izgleda kao formalnost. Piše da nije obavezujuće, pa se čita površno i potpisuje brzo, u želji da se posao pomeri napred. U stvarnosti to je dokument koji postavlja pravila celog procesa koji sledi, a neki njegovi delovi obavezuju potpuno.' },
       { kind: 'h2', text: 'Šta obično stoji u njemu' },
@@ -2775,7 +2775,7 @@ const sr: Article[] = [
       'poverljivost u prodaji firme',
       'prodaja firme',
     ],
-    cover: { src: '/images/team/stefan-petrovic-advokat-za-privredno-pravo.jpg', alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u', caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.', person: 'stefan-petrovic' },
+    cover: { src: '/images/insights/confidentiality.jpg', alt: '' },
     body: [
       { kind: 'p', text: 'Ugovor o poverljivosti je prvi dokument koji se potpisuje u prodaji firme i obično najmanje čitani. Potpisuje se da bi razgovor mogao da počne, najčešće na obrascu koji je doneo kupac. Taj papir je jedino što stoji između vas i konkurenta koji je upravo video vaše marže po kupcu.' },
       { kind: 'h2', text: 'Šta NDA zaista radi' },
