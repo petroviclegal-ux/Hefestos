@@ -18,7 +18,7 @@ import type { Article } from './insights';
  * investor names are mentioned.
  */
 
-const COVER = '/images/team/stefan-petrovic-advokat-hefestos-capital.jpg';
+const COVER = '/images/team/samir-shalabi-hefestos-capital.jpg';
 
 export const investorEn: Article[] = [
   {
@@ -38,9 +38,9 @@ export const investorEn: Article[] = [
     ],
     cover: {
       src: COVER,
-      alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital',
-      caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
-      person: 'stefan-petrovic',
+      alt: 'Samir Shalabi, Middle East Representative of Hefestos Capital',
+      caption: 'Samir Shalabi, Middle East Representative of Hefestos Capital.',
+      person: 'samir-shalabi',
     },
     body: [
       { kind: 'p', text: 'An investor buys a share of a company’s future cash flow and pays for it with money and with conditions. Owners looking for one usually think about the amount and the percentage. The investor thinks first about how and when it gets its money back, and every condition it asks for follows from that answer. Below: who invests in private companies in Serbia, what each type asks for, what to prepare, how the process runs and what ends up in the shareholders’ agreement.' },
@@ -151,9 +151,9 @@ export const investorSr: Article[] = [
     ],
     cover: {
       src: COVER,
-      alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u',
-      caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
-      person: 'stefan-petrovic',
+      alt: 'Samir Shalabi, predstavnik Hefestos Capital-a za Bliski istok',
+      caption: 'Samir Shalabi, predstavnik Hefestos Capital-a za Bliski istok.',
+      person: 'samir-shalabi',
     },
     body: [
       { kind: 'p', text: 'Investitor kupuje deo budućeg novčanog toka firme i plaća ga novcem i uslovima. Vlasnik koji traži investitora obično razmišlja o iznosu i procentu. Investitor prvo razmišlja o tome kako će i kada povratiti novac, a svaki uslov koji postavlja proizlazi iz tog odgovora. Ovaj tekst opisuje ko ulaže u privatne firme u Srbiji, šta koji tip investitora traži, šta treba pripremiti, kako teče postupak i šta na kraju piše u ugovoru članova društva.' },

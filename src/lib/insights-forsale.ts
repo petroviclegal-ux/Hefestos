@@ -35,7 +35,7 @@ import type { Article } from './insights';
  * funnel example uses invented figures and says so.
  */
 
-const COVER = '/images/team/stefan-petrovic-hefestos-capital-beograd.jpg';
+const COVER = '/images/team/alexey-kichaykin-hefestos-capital.jpg';
 
 export const forSaleEn: Article[] = [
   {
@@ -55,9 +55,9 @@ export const forSaleEn: Article[] = [
     ],
     cover: {
       src: COVER,
-      alt: 'Stefan Petrović, lawyer and partner at Hefestos Capital',
-      caption: 'Stefan Petrović, lawyer and partner at Hefestos Capital.',
-      person: 'stefan-petrovic',
+      alt: 'Alexey Kichaykin, Chief Executive Officer of Hefestos Capital',
+      caption: 'Alexey Kichaykin, Chief Executive Officer of Hefestos Capital.',
+      person: 'alexey-kichaykin',
     },
     body: [
       { kind: 'p', text: 'A search for companies for sale in Serbia usually ends on listing sites: classified ad portals, business-for-sale marketplaces, posts by brokers. Those sites carry only part of what is actually for sale, and the part where weak offers outnumber good ones by more than elsewhere in the market. The acquisition itself, from valuation to registration of the new owner, is described on [buying a company in Serbia](kupovina-firme).' },
@@ -156,9 +156,9 @@ export const forSaleSr: Article[] = [
     ],
     cover: {
       src: COVER,
-      alt: 'Stefan Petrović, advokat i partner u Hefestos Capital-u',
-      caption: 'Stefan Petrović, advokat i partner u Hefestos Capital-u.',
-      person: 'stefan-petrovic',
+      alt: 'Alexey Kichaykin, izvršni direktor Hefestos Capital-a',
+      caption: 'Alexey Kichaykin, izvršni direktor Hefestos Capital-a.',
+      person: 'alexey-kichaykin',
     },
     body: [
       { kind: 'p', text: 'Ko pretražuje firme na prodaju najčešće završi na oglasima: portali za male oglase, berze firmi, objave posrednika. Tamo je samo deo firmi koje su u Srbiji stvarno na prodaji, i to deo u kome je slabih ponuda srazmerno više nego na ostatku tržišta. Sama kupovina, od procene vrednosti do upisa novog vlasnika, opisana je na stranici [kupovina firme u Srbiji](kupovina-firme).' },
