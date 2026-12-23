@@ -120,7 +120,7 @@ export type SiteContent = {
 const en: SiteContent = {
   home: {
     heroKicker: 'Independent Investment Banking · Since 2001',
-    heroTitle: 'Building bridges in emerging markets',
+    heroTitle: 'M&A advisory for selling and buying companies in Serbia',
     heroLead:
       'Hefestos Capital is an independent investment banking and M&A advisory firm. We help owners, companies and institutions sell, buy, merge and raise capital across the emerging markets of Europe, Asia and Africa.',
     heroPrimary: 'Discuss a transaction',
@@ -438,7 +438,7 @@ const en: SiteContent = {
 const sr: SiteContent = {
   home: {
     heroKicker: 'Nezavisno investiciono bankarstvo · Od 2001.',
-    heroTitle: 'Gradimo mostove na tržištima u razvoju',
+    heroTitle: 'M&A savetovanje za prodaju i kupovinu firmi u Srbiji',
     heroLead:
       'Hefestos Capital je nezavisna investiciono-bankarska i M&A savetodavna firma. Pomažemo vlasnicima, kompanijama i institucijama da prodaju, kupe, spoje kompanije i prikupe kapital na tržištima u razvoju Evrope, Azije i Afrike.',
     heroPrimary: 'Razgovarajmo o transakciji',

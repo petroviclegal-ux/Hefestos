@@ -352,6 +352,14 @@ export default function SellACompanyPage({ params }: { params: { locale: string 
                 </div>
               ))}
             </div>
+            <div className="mt-12 flex flex-wrap items-center gap-6 border-t border-ink/10 pt-8">
+              <CTALink href={href(locale, LANDING_PATHS.buyACompany)} variant="ghost">
+                {t.common.buyACompany}
+              </CTALink>
+              <CTALink href={href(locale, LANDING_PATHS.maAdvisorySerbia)} variant="ghost">
+                {t.common.maInSerbia}
+              </CTALink>
+            </div>
           </article>
         </Container>
       </Section>

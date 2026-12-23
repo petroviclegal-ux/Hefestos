@@ -13,7 +13,7 @@ import { faqSchema } from '@/lib/structured-data';
 import { getContent } from '@/lib/content';
 import { getArticles } from '@/lib/insights';
 import { getMessages, href } from '@/lib/i18n';
-import { LOCALES, NAV_PATHS, DEFAULT_LOCALE, isLocale, type Locale } from '@/lib/site';
+import { LOCALES, NAV_PATHS, LANDING_PATHS, DEFAULT_LOCALE, isLocale, type Locale } from '@/lib/site';
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -25,15 +25,18 @@ export function generateMetadata({ params }: { params: { locale: string } }): Me
   return buildMetadata({
     locale,
     segment: '',
+    // The home page competes for the head terms, so the phrase comes first and
+    // the brand is shortened to fit the ~60 characters a result shows.
+    absoluteTitle: true,
     title: isSr
-      ? 'Investiciono bankarstvo i M&A savetovanje'
-      : 'Investment Banking & M&A Advisory',
+      ? 'M&A savetnik u Srbiji: prodaja i kupovina firmi | Hefestos'
+      : 'M&A Advisory in Serbia: Selling & Buying Companies | Hefestos',
     description: isSr
-      ? 'Nezavisna investiciono-bankarska firma u Beogradu. Savetujemo vlasnike pri prodaji firme, kupovini, spajanjima i prikupljanju kapitala.'
-      : 'Hefestos Capital is an independent investment banking firm advising on selling and buying companies, mergers and capital raising across emerging markets.',
+      ? 'M&A savetovanje u Beogradu od 2001: prodaja firme, kupovina firme, spajanja i akvizicije i prikupljanje kapitala. Više od 400 zatvorenih transakcija.'
+      : 'M&A advisory in Belgrade since 2001: selling and buying companies in Serbia, mergers and acquisitions and capital raising. Over 400 transactions closed.',
     keywords: isSr
-      ? ['investiciono bankarstvo', 'M&A savetnik', 'prodaja kompanije', 'prikupljanje kapitala', 'Beograd']
-      : ['investment banking', 'M&A advisory', 'sell a company', 'capital raising', 'emerging markets'],
+      ? ['M&A savetovanje Srbija', 'prodaja firme', 'kupovina firme', 'spajanja i akvizicije', 'investiciono bankarstvo', 'Beograd']
+      : ['M&A advisory Serbia', 'sell a company in Serbia', 'buy a company in Serbia', 'mergers and acquisitions Serbia', 'investment banking Serbia'],
   });
 }
 
@@ -96,6 +99,22 @@ export default function HomePage({ params }: { params: { locale: string } }) {
                   {h.heroSecondary}
                 </CTALink>
               </div>
+              <nav
+                aria-label={t.common.ourServices}
+                className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-bone/70"
+              >
+                <Link href={href(locale, LANDING_PATHS.sellACompany)} className="underline-offset-4 hover:text-bone hover:underline">
+                  {t.common.sellACompany}
+                </Link>
+                <span aria-hidden="true" className="text-bone/30">·</span>
+                <Link href={href(locale, LANDING_PATHS.buyACompany)} className="underline-offset-4 hover:text-bone hover:underline">
+                  {t.common.buyACompany}
+                </Link>
+                <span aria-hidden="true" className="text-bone/30">·</span>
+                <Link href={href(locale, LANDING_PATHS.maAdvisorySerbia)} className="underline-offset-4 hover:text-bone hover:underline">
+                  {t.common.maInSerbia}
+                </Link>
+              </nav>
             </Reveal>
           </div>
         </Container>

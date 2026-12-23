@@ -15,6 +15,7 @@ import { getContent } from '@/lib/content';
 import {
   LOCALES,
   NAV_PATHS,
+  LANDING_PATHS,
   DEFAULT_LOCALE,
   PERSON_PROFILES,
   isLocale,
@@ -169,6 +170,33 @@ export default function ArticlePage({ params }: { params: { locale: string; slug
               </Link>
             </div>
           </article>
+
+          {/* Every article points at the three service pages with the phrase
+              each one targets, so the articles that collect search traffic
+              pass it on to the pages meant to rank for the commercial terms. */}
+          <nav
+            aria-label={t.common.ourServices}
+            className="mx-auto mt-16 max-w-prose border border-ink/10 bg-bone-200/50 p-8"
+          >
+            <h2 className="font-serif text-xl text-ink">{t.common.ourServices}</h2>
+            <ul className="mt-5 space-y-3">
+              <li>
+                <Link href={href(locale, LANDING_PATHS.sellACompany)} className="font-serif text-lg text-ink hover:text-maroon">
+                  {t.common.sellACompany}
+                </Link>
+              </li>
+              <li>
+                <Link href={href(locale, LANDING_PATHS.buyACompany)} className="font-serif text-lg text-ink hover:text-maroon">
+                  {t.common.buyACompany}
+                </Link>
+              </li>
+              <li>
+                <Link href={href(locale, LANDING_PATHS.maAdvisorySerbia)} className="font-serif text-lg text-ink hover:text-maroon">
+                  {t.common.maInSerbia}
+                </Link>
+              </li>
+            </ul>
+          </nav>
 
           {related.length > 0 && (
             <div className="mx-auto mt-16 max-w-prose border-t border-ink/10 pt-10">

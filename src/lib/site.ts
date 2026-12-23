@@ -105,6 +105,8 @@ export const LANDING_PATHS = {
   // A Serbian segment in both locales: the page exists for the query
   // "prodaja firme", and the URL is what the Serbian result displays.
   sellACompany: 'prodaja-firme',
+  // Same reasoning, for the query "kupovina firme".
+  buyACompany: 'kupovina-firme',
 } as const;
 
 /**

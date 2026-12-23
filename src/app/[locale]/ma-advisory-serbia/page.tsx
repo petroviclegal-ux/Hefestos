@@ -5,6 +5,8 @@ import { PageHero, BreadcrumbBar } from '@/components/PageHero';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { Reveal } from '@/components/Reveal';
 import { FAQ } from '@/components/FAQ';
+import { StatBar } from '@/components/StatBar';
+import { getContent } from '@/lib/content';
 import { JsonLd } from '@/components/JsonLd';
 import { buildMetadata } from '@/lib/seo';
 import { faqSchema } from '@/lib/structured-data';
@@ -45,13 +47,17 @@ export function generateMetadata({ params }: { params: { locale: string } }): Me
   return buildMetadata({
     locale,
     segment: LANDING_PATHS.maAdvisorySerbia,
-    title: isSr ? 'M&A savetovanje u Srbiji' : 'M&A Advisory in Serbia',
+    absoluteTitle: true,
+    title: isSr
+      ? 'M&A savetovanje u Srbiji: spajanja i akvizicije | Hefestos'
+      : 'M&A Advisory in Serbia: Mergers & Acquisitions | Hefestos',
     description: isSr
       ? 'M&A savetnik u Beogradu od 2001. Vodimo prodaju i kupovinu firmi, dokapitalizaciju i prikupljanje kapitala u Srbiji i regionu.'
       : 'Independent M&A advisory and investment banking in Serbia since 2001. Sell-side and buy-side mandates, capital raising and special situations.',
     keywords: isSr
       ? [
           'M&A savetovanje Srbija',
+          'spajanja i akvizicije',
           'M&A savetnik Beograd',
           'investiciono bankarstvo Srbija',
           'prodaja firme u Srbiji',
@@ -82,6 +88,8 @@ type Copy = {
   h1: string;
   lede: string;
   crumb: string;
+  statsHeading: string;
+  statsBody: string;
   clientsHeading: string;
   clients: { title: string; body: string }[];
   mandateHeading: string;
@@ -104,6 +112,9 @@ const COPY: Record<Locale, Copy> = {
     lede:
       'Hefestos Capital savetuje vlasnike, kupce i investitore pri prodaji i kupovini firmi, spajanjima i prikupljanju kapitala u Srbiji i regionu. Iz Beograda radimo od 2001.',
     crumb: 'M&A savetovanje u Srbiji',
+    statsHeading: 'Spajanja i akvizicije iz Beograda od 2001.',
+    statsBody:
+      'Tim od preko 30 ljudi vodi M&A transakcije, prodaju i kupovinu firmi i prikupljanje kapitala. Brojke ispod obuhvataju sve projekte i transakcije na kojima je tim radio od početka.',
     clientsHeading: 'Za koga radimo',
     clients: [
       {
@@ -185,6 +196,9 @@ const COPY: Record<Locale, Copy> = {
     lede:
       'Hefestos Capital advises owners, buyers and investors on company sales and acquisitions, mergers and capital raising in Serbia and the wider region. We have worked from Belgrade since 2001.',
     crumb: 'M&A Advisory in Serbia',
+    statsHeading: 'Mergers and acquisitions from Belgrade since 2001',
+    statsBody:
+      'A team of over 30 people runs M&A transactions, company sales and acquisitions and capital raising. The figures below cover every project and transaction the team has worked on since the start.',
     clientsHeading: 'Who we act for',
     clients: [
       {
@@ -289,6 +303,19 @@ export default function MaAdvisorySerbiaPage({ params }: { params: { locale: str
         />
       </BreadcrumbBar>
 
+      {/* TRACK RECORD: the firm's published figures, same as the home page */}
+      <Section className="bg-bone-200/50">
+        <Container>
+          <div className="max-w-prose">
+            <h2 className="font-serif text-2xl text-ink sm:text-3xl">{copy.statsHeading}</h2>
+            <p className="mt-6 leading-relaxed text-ink/75">{copy.statsBody}</p>
+          </div>
+          <div className="mt-10">
+            <StatBar stats={getContent(locale).stats} />
+          </div>
+        </Container>
+      </Section>
+
       {/* WHO WE ACT FOR */}
       <Section>
         <Container>
@@ -335,6 +362,9 @@ export default function MaAdvisorySerbiaPage({ params }: { params: { locale: str
           <div className="mt-10 flex flex-wrap items-center gap-6">
             <CTALink href={href(locale, LANDING_PATHS.sellACompany)} variant="ghost">
               {t.common.sellACompany}
+            </CTALink>
+            <CTALink href={href(locale, LANDING_PATHS.buyACompany)} variant="ghost">
+              {t.common.buyACompany}
             </CTALink>
             <CTALink href={href(locale, NAV_PATHS.services)} variant="ghost">
               {t.common.ourServices}

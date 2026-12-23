@@ -90,6 +90,9 @@ export default function ServicesPage({ params }: { params: { locale: string } })
             <CTALink href={href(locale, LANDING_PATHS.sellACompany)} variant="ghost">
               {t.common.sellACompany}
             </CTALink>
+            <CTALink href={href(locale, LANDING_PATHS.buyACompany)} variant="ghost">
+              {t.common.buyACompany}
+            </CTALink>
             <CTALink href={href(locale, LANDING_PATHS.maAdvisorySerbia)} variant="ghost">
               {t.common.maInSerbia}
             </CTALink>

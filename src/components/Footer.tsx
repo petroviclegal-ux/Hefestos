@@ -68,6 +68,14 @@ export function Footer({ locale }: { locale: Locale }) {
               </li>
               <li>
                 <Link
+                  href={href(locale, LANDING_PATHS.buyACompany)}
+                  className="text-bone/70 transition-colors hover:text-bone"
+                >
+                  {t.common.buyACompany}
+                </Link>
+              </li>
+              <li>
+                <Link
                   href={href(locale, LANDING_PATHS.maAdvisorySerbia)}
                   className="text-bone/70 transition-colors hover:text-bone"
                 >

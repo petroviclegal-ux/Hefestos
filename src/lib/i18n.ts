@@ -58,6 +58,7 @@ const en = {
     faq: 'Frequently asked questions',
     updated: 'Updated',
     sellACompany: 'Selling a company in Serbia',
+    buyACompany: 'Buying a company in Serbia',
   },
 };
 
@@ -109,6 +110,7 @@ const sr = {
     faq: 'Česta pitanja',
     updated: 'Ažurirano',
     sellACompany: 'Prodaja firme',
+    buyACompany: 'Kupovina firme',
   },
 } satisfies Messages;
 
