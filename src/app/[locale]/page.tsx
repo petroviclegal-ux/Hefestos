@@ -111,6 +111,10 @@ export default function HomePage({ params }: { params: { locale: string } }) {
                   {t.common.buyACompany}
                 </Link>
                 <span aria-hidden="true" className="text-bone/30">·</span>
+                <Link href={href(locale, LANDING_PATHS.valuation)} className="underline-offset-4 hover:text-bone hover:underline">
+                  {t.common.valuation}
+                </Link>
+                <span aria-hidden="true" className="text-bone/30">·</span>
                 <Link href={href(locale, LANDING_PATHS.maAdvisorySerbia)} className="underline-offset-4 hover:text-bone hover:underline">
                   {t.common.maInSerbia}
                 </Link>

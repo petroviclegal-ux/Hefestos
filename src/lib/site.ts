@@ -107,6 +107,8 @@ export const LANDING_PATHS = {
   sellACompany: 'prodaja-firme',
   // Same reasoning, for the query "kupovina firme".
   buyACompany: 'kupovina-firme',
+  // For the query "procena vrednosti firme".
+  valuation: 'procena-vrednosti-firme',
 } as const;
 
 /**

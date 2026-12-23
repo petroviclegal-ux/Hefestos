@@ -80,6 +80,10 @@ const READING = [
   'normalised-ebitda-adjustments-buyers-accept',
   'due-diligence-what-buyers-look-for',
   'how-much-does-it-cost-to-sell-a-company',
+  'when-to-sell-a-company',
+  'merger-of-companies-serbia',
+  'joint-venture-in-serbia',
+  'finding-an-investor-for-a-company-serbia',
   'ma-market-review-h1-2026',
 ] as const;
 

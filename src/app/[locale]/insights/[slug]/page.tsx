@@ -191,6 +191,11 @@ export default function ArticlePage({ params }: { params: { locale: string; slug
                 </Link>
               </li>
               <li>
+                <Link href={href(locale, LANDING_PATHS.valuation)} className="font-serif text-lg text-ink hover:text-maroon">
+                  {t.common.valuation}
+                </Link>
+              </li>
+              <li>
                 <Link href={href(locale, LANDING_PATHS.maAdvisorySerbia)} className="font-serif text-lg text-ink hover:text-maroon">
                   {t.common.maInSerbia}
                 </Link>

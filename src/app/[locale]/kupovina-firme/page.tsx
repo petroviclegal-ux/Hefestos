@@ -70,6 +70,12 @@ export function generateMetadata({ params }: { params: { locale: string } }): Me
 }
 
 const READING = [
+  'buying-an-existing-company-serbia',
+  'companies-for-sale-in-serbia',
+  'price-of-a-doo-company-serbia',
+  'change-of-ownership-doo-apr',
+  'merger-of-companies-serbia',
+  'joint-venture-in-serbia',
   'share-deal-or-asset-deal-in-serbia',
   'due-diligence-what-buyers-look-for',
   'how-to-value-a-business',

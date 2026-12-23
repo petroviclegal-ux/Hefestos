@@ -59,6 +59,7 @@ const en = {
     updated: 'Updated',
     sellACompany: 'Selling a company in Serbia',
     buyACompany: 'Buying a company in Serbia',
+    valuation: 'Company valuation in Serbia',
   },
 };
 
@@ -111,6 +112,7 @@ const sr = {
     updated: 'Ažurirano',
     sellACompany: 'Prodaja firme',
     buyACompany: 'Kupovina firme',
+    valuation: 'Procena vrednosti firme',
   },
 } satisfies Messages;
 

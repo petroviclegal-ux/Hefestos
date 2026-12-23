@@ -2814,8 +2814,8 @@ const sr: Article[] = [
 ];
 
 const byLocale: Record<Locale, Article[]> = {
-  en: [...en, ...saleEn, ...teamEn, ...gulfEn, ...sanctionsEn, ...ownersEn, ...partnersEn, ...mergerEn, ...forSaleEn, ...investorEn, ...jvEn],
-  sr: [...sr, ...saleSr, ...teamSr, ...gulfSr, ...sanctionsSr, ...ownersSr, ...partnersSr, ...mergerSr, ...forSaleSr, ...investorSr, ...jvSr],
+  en: [...en, ...saleEn, ...teamEn, ...gulfEn, ...sanctionsEn, ...ownersEn, ...partnersEn, ...mergerEn, ...forSaleEn, ...investorEn, ...jvEn, ...whenToSellEn, ...dooValueEn, ...ownerChangeEn, ...solePropEn, ...readyMadeEn, ...blockedSaleEn],
+  sr: [...sr, ...saleSr, ...teamSr, ...gulfSr, ...sanctionsSr, ...ownersSr, ...partnersSr, ...mergerSr, ...forSaleSr, ...investorSr, ...jvSr, ...whenToSellSr, ...dooValueSr, ...ownerChangeSr, ...solePropSr, ...readyMadeSr, ...blockedSaleSr],
 };
 
 /** Slug of the person who signs an article, or undefined for unsigned ones. */
