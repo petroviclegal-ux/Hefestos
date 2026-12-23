@@ -29,6 +29,9 @@ export function GET(): Response {
   const entries: { loc: string; images: string[] }[] = [];
 
   for (const locale of LOCALES) {
+    // Home page: the company logo, so Google has a raster logo to show for
+    // the brand name instead of picking a team portrait.
+    entries.push({ loc: pageUrl(locale, ''), images: ['/images/hefestos-capital-logo.png', '/og/hefestos-capital.png'] });
     const people = getContent(locale).management.people;
     entries.push({
       loc: pageUrl(locale, NAV_PATHS.management),

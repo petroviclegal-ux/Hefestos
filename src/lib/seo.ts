@@ -18,7 +18,7 @@ type PageSeoInput = {
   absoluteTitle?: boolean;
 };
 
-const DEFAULT_OG = '/og/og-default.svg';
+const DEFAULT_OG = '/og/hefestos-capital.png';
 
 /** Map our locale codes to OpenGraph locale strings. */
 const OG_LOCALE: Record<Locale, string> = { en: 'en_US', sr: 'sr_RS' };

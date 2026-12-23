@@ -17,8 +17,8 @@ export function organizationSchema(locale: Locale) {
     name: site.name,
     legalName: site.legalName,
     url: site.url,
-    logo: absoluteUrl('/icon.svg'),
-    image: absoluteUrl('/og/og-default.svg'),
+    logo: absoluteUrl('/images/hefestos-capital-logo.png'),
+    image: absoluteUrl('/og/hefestos-capital.png'),
     description: c.home.heroLead,
     foundingDate: String(site.foundedYear),
     address: {
@@ -58,7 +58,7 @@ export function professionalServiceSchema(locale: Locale) {
     '@id': `${site.url}/#service`,
     name: site.name,
     url: site.url,
-    image: absoluteUrl('/og/og-default.svg'),
+    image: absoluteUrl('/og/hefestos-capital.png'),
     description: c.services.lead,
     address: {
       '@type': 'PostalAddress',
@@ -179,7 +179,7 @@ export function articleSchema(input: {
     publisher: {
       '@type': 'Organization',
       name: site.name,
-      logo: { '@type': 'ImageObject', url: absoluteUrl('/icon.svg') },
+      logo: { '@type': 'ImageObject', url: absoluteUrl('/images/hefestos-capital-logo.png') },
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': absoluteUrl(input.path) },
   };
