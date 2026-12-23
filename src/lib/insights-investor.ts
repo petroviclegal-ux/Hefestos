@@ -24,7 +24,7 @@ export const investorEn: Article[] = [
   {
     slug: 'finding-an-investor-for-a-company-serbia',
     date: '2026-08-05',
-    author: 'stefan-petrovic',
+    author: 'samir-shalabi',
     title: 'Raising Capital in Serbia: Finding the Right Investor',
     description:
       'Raising capital in Serbia: strategic partner, fund, family office, angel or bank, what each asks for, what to prepare and what to agree with the investor.',
@@ -136,7 +136,7 @@ export const investorSr: Article[] = [
   {
     slug: 'finding-an-investor-for-a-company-serbia',
     date: '2026-08-05',
-    author: 'stefan-petrovic',
+    author: 'samir-shalabi',
     title: 'Kako naći investitora za firmu: ko ulaže i šta traži',
     description:
       'Investitor za firmu u Srbiji: strateški partner, fond, family office ili banka, šta ko traži, šta pripremiti i šta ugovoriti sa investitorom.',

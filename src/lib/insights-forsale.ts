@@ -41,7 +41,7 @@ export const forSaleEn: Article[] = [
   {
     slug: 'companies-for-sale-in-serbia',
     date: '2026-07-08',
-    author: 'stefan-petrovic',
+    author: 'alexey-kichaykin',
     title: 'Companies for Sale in Serbia: Where to Find and How to Check',
     description:
       'Where to find companies for sale in Serbia, what listings leave out, how to check one in APR, NBS and bankruptcy registers, and how to approach owners.',
@@ -141,7 +141,7 @@ export const forSaleSr: Article[] = [
   {
     slug: 'companies-for-sale-in-serbia',
     date: '2026-07-08',
-    author: 'stefan-petrovic',
+    author: 'alexey-kichaykin',
     title: 'Firme na prodaju u Srbiji: gde ih naći i kako ih proveriti',
     description:
       'Gde kupci nalaze firme na prodaju u Srbiji, šta oglasi ne pokazuju, kako proveriti firmu u APR, NBS i stečajnim registrima i kako se pristupa vlasniku.',
