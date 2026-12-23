@@ -9,6 +9,12 @@ import { mergerEn, mergerSr } from './insights-merger';
 import { forSaleEn, forSaleSr } from './insights-forsale';
 import { investorEn, investorSr } from './insights-investor';
 import { jvEn, jvSr } from './insights-jv';
+import { whenToSellEn, whenToSellSr } from './insights-whentosell';
+import { dooValueEn, dooValueSr } from './insights-doovalue';
+import { ownerChangeEn, ownerChangeSr } from './insights-ownerchange';
+import { solePropEn, solePropSr } from './insights-soleprop';
+import { readyMadeEn, readyMadeSr } from './insights-readymade';
+import { blockedSaleEn, blockedSaleSr } from './insights-blockedsale';
 
 /**
  * Bilingual "Insights" articles — the site's SEO content engine. Each article
